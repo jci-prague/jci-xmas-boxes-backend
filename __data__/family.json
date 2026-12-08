@@ -1,1 +1,2044 @@
-[{"centerId":"c0001","id":"13edc2da-b187-43e4-a4a2-3176ea3190c2","free":true,"children":[{"name":"Antonín","age":16,"gender":"Male","specifics":"parfém, fotbal, hry na mobilu","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"95c8a15f-fe08-4bef-9ef0-e50b7289776f","free":true,"children":[{"name":"Pavel","age":15,"gender":"Male","specifics":"sluchátka, florbal, 3D stěna","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"a24a7cb7-f71f-4d29-9d90-01f34553cf86","free":true,"children":[{"name":"Petr","age":10,"gender":"Male","specifics":"Minecraft , hudba, autíčka, fotbal","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"813c1815-7118-459d-9a8b-cf26def33a07","free":true,"children":[{"name":"Tonik","age":10,"gender":"Male","specifics":"Labubu, keramika, házená, mobil","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"4d5ef191-6aaf-47d8-84a1-9392ec18b787","free":true,"children":[{"name":"Milan","age":9,"gender":"Male","specifics":"Hokejové kartičky, hokej, stavebnice, keramika","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"d66956e7-6c7e-4924-9ecc-8b48cdc4540a","free":true,"children":[{"name":"David","age":9,"gender":"Male","specifics":"Labubu kartičky, hokej, baví ho počítače","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"602787d8-44b2-4133-ad22-1b9d60e14f20","free":true,"children":[{"name":"Adela","age":8,"gender":"Female","specifics":"Barbie, tvoření, panenky","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"071d34f4-3dc5-400f-b17f-f7e772b25200","free":true,"children":[{"name":"Soňa","age":17,"gender":"Female","specifics":"kosmetika, tvoření, pletení, líčení","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"2a1b5a5f-d3a8-4e82-a1cb-451cabba00c8","free":true,"children":[{"name":"Margita","age":16,"gender":"Female","specifics":"parfém, tanec, flétna, líčení","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"491db380-a261-4651-b522-dbf82dc1f222","free":true,"children":[{"name":"Kristýna","age":15,"gender":"Female","specifics":"čtení, hnihy (L. Lanczová), tvoření, keramika","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"fe94e9ef-d5d8-4d7d-b119-010d228ad432","free":true,"children":[{"name":"Eliška","age":15,"gender":"Female","specifics":"diamantové malování, tvoření, malování, hudba","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"6df212be-5af3-4878-ab8f-042c74f7526c","free":true,"children":[{"name":"Marta","age":10,"gender":"Female","specifics":"vyšívání, vyrábění,  tvoření, keramika, tanec","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"99a0bdd6-fbee-4233-a2b0-325651869ed2","free":true,"children":[{"name":"Isabela","age":9,"gender":"Female","specifics":"malování podle čísel, čtení, panenky","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"10027b05-b2d6-4d55-b8c1-ee1a400cbd67","free":true,"children":[{"name":"Erika","age":11,"gender":"Female","specifics":"diamantové malování, ruční práce, hraní, keramika","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"c45ff35f-43ed-4310-8f37-cd31bcc76488","free":true,"children":[{"name":"Michal","age":16,"gender":"Male","specifics":"fotbal - gólman","url":""},{"name":"Milan","age":16,"gender":"Male","specifics":"fotbal, práce na PC, vaření","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"f06b2009-bce1-4c0a-b61f-fd8d9060bf82","free":true,"children":[{"name":"Radek","age":9,"gender":"Male","specifics":"stavebnice, autíčka RC","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"a688ae81-e219-41fb-92b8-3268eb29c3e8","free":true,"children":[{"name":"Adéla","age":14,"gender":"Female","specifics":"má ráda koně, čtení pro dívky, kosmetika","url":""},{"name":"Maruška","age":9,"gender":"Female","specifics":"ráda čte a maluje, tvořivý sešit, pastelky, panenka","url":""},{"name":"Ondra","age":12,"gender":"Male","specifics":"fotbalový míč","url":""},{"name":"Honza","age":11,"gender":"Male","specifics":"kreativní stavebnice","url":""},{"name":"Dan","age":8,"gender":"Male","specifics":"autíčka, Lego, Cheva","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"4235c221-6083-4165-9dc9-c130b4f26a65","free":true,"children":[{"name":"Amálka","age":14,"gender":"Female","specifics":"omalovánky, pastelky, středně mentálně postižená","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"f4e52ca5-baa6-4a74-9b91-218e5ccdf3b7","free":true,"children":[{"name":"Laura","age":8,"gender":"Female","specifics":"panenka Barbie, omalovánky","url":""},{"name":"Jára","age":10,"gender":"Male","specifics":"stavebnice Lego Duplo, omalovánky","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"595640b9-bd48-46f5-a37e-26b5695531ff","free":true,"children":[{"name":"Martin","age":15,"gender":"Male","specifics":"fotbal, kolo, sport","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"1d0363ae-a6d4-4d36-9b3e-0bbf7c27da6d","free":true,"children":[{"name":"Štefan","age":14,"gender":"Male","specifics":"basketbalové boty vel. 41, hraje basket za krajský přebor","url":""},{"name":"Nikolas","age":8,"gender":"Male","specifics":"starší mobilní telefon","url":""},{"name":"Helena","age":11,"gender":"Female","specifics":"velká fotbalová hráčka - fotbalový dres","url":""},{"name":"Jessica","age":10,"gender":"Female","specifics":"kosmetika, parfém","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"808307ce-510f-49a9-9b0c-9bf1fe87b463","free":true,"children":[{"name":"Natálie","age":13,"gender":"Female","specifics":"kosmetika, sluchátka k telefonu, gumičky do vlasů","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"4354c2dc-ab79-4997-a744-34ffba70bd39","free":true,"children":[{"name":"Marek","age":14,"gender":"Male","specifics":"kopačky vel. 41, fotbalový fanda","url":""},{"name":"Vojta","age":17,"gender":"Male","specifics":"fotbal, kolo, sport","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"1adb2226-0d79-452d-a1aa-f96554c51e77","free":true,"children":[{"name":"Fabricio","age":12,"gender":"Male","specifics":"fotbalový míč","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"4c957a52-5fb1-4912-8f13-64b989cb31be","free":true,"children":[{"name":"Renda","age":12,"gender":"Male","specifics":"starší mobilní telefon","url":""},{"name":"Šimon","age":17,"gender":"Male","specifics":"box, zkouší boxovat","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"51fa3065-f74a-4f48-a8b5-dd1c832a5a39","free":true,"children":[{"name":"Jirka","age":18,"gender":"Male","specifics":"autíčka, akční postavičky, středně mentálně postižený","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"5fefffe5-4678-4c95-a01b-06d97e482617","free":true,"children":[{"name":"Erika","age":5,"gender":"Female","specifics":"panenka Barbie, čelenka do vlasů, obrázková kniha, prstýnek, bublifuk","url":""},{"name":"Verča","age":8,"gender":"Female","specifics":"gumičky do vlasů, sponky, zábavné úkoly - tvořivý sešit, panenka Barbie","url":""},{"name":"Ernest","age":17,"gender":"Male","specifics":"fotbal, zahradničení","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"f79ed11e-0448-426c-86cf-672519dcbb3d","free":true,"children":[{"name":"Vlastimil","age":18,"gender":"Male","specifics":"tepláková souprava M","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"150d8814-a1ee-42a5-8a1d-fcbfa5b62e5f","free":true,"children":[{"name":"Michal","age":8,"gender":"Male","specifics":"autíčko, kniha o autech nebo dopravních prostředcích, bublifuk","url":""},{"name":"Nikolka","age":6,"gender":"Female","specifics":"panenka Barbie, vyškrabovací obrázky, pastelky, trojhranné","url":""},{"name":"Vanesa","age":12,"gender":"Female","specifics":"kulma nebo žehlička na vlasy","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"091315df-1ec0-45d2-833f-c9aa455c64c7","free":true,"children":[{"name":"Kristína","age":8,"gender":"Female","specifics":"panenka Barbie, šaty, omalovánky s princeznami, gumičky do vlasů","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"6994162a-5be6-48f8-821f-3ecf053452d3","free":true,"children":[{"name":"Lívia","age":6,"gender":"Female","specifics":"panenka, omalovánky, čelenka do vlasů, prstýnek, bublifuk","url":""},{"name":"Elizabet","age":5,"gender":"Female","specifics":"panenka, knížka s Krtečkem, čelenka do vlasů, bublifuk","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"cb3055d6-b508-4061-8676-680536112cbe","free":true,"children":[{"name":"Kristína","age":12,"gender":"Female","specifics":"kosmetika, parfém","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"d2923fb7-4177-4e1c-9ea5-6f61128331a0","free":true,"children":[{"name":"Kačka","age":12,"gender":"Female","specifics":"sluchátka k telefonu, čelenka, gumičky do vlasů, bublifuk","url":""},{"name":"Pepa","age":11,"gender":"Male","specifics":"auto, deodorant, sprchový gel, pastelky, tvořivý sešit - tajenky, počítání","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"d953e558-cfad-4ce7-8dc1-77b16159b8be","free":true,"children":[{"name":"Jirka","age":16,"gender":"Male","specifics":"kosmetika, cestovní taška","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"a6c6534e-37d8-405e-973c-ef36d6869adb","free":true,"children":[{"name":"Eliška","age":15,"gender":"Female","specifics":"fén na vlasy, kosmetika, kabelka","url":""},{"name":"Natálie","age":11,"gender":"Female","specifics":"batoh, výtvarné potřeby, sponky a gumičky do vlasů","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"097a842f-2d56-4e2c-9ae5-f16adfb1ac1a","free":true,"children":[{"name":"Sandra","age":16,"gender":"Female","specifics":"tepláková souprava XS","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"bfdca7cb-7f80-4a36-8a54-1f8a6aa646b1","free":true,"children":[{"name":"Radim","age":8,"gender":"Male","specifics":"autodráha, kniha o autech","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"1128153b-4829-414c-853d-2d932f340f3d","free":true,"children":[{"name":"Jirka","age":10,"gender":"Male","specifics":"sluchátka k telefonu, auto na ovládání","url":""},{"name":"Sam","age":7,"gender":"Male","specifics":"hračka - letadlo, kniha o dopravních prostředcích","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"0cd8fb34-7420-472e-8e8f-849ab469c3c4","free":true,"children":[{"name":"Natálie","age":16,"gender":"Female","specifics":"kosmetika, líčení, sluchátka","url":""}],"placeId":"p0003"},{"centerId":"c0001","id":"d763589e-5a47-4af5-b734-8542bd56381a","free":true,"children":[{"name":"Lucka","age":20,"gender":"Female","specifics":"tepláková souprava XS","url":""},{"name":"Radek","age":17,"gender":"Male","specifics":"fotbal","url":""}],"placeId":"p0003"},{"centerId":"c0004","id":"7b410603-d137-42f2-8a3e-f17a143ee09c","free":true,"children":[{"name":"Dominika","age":9,"gender":"Female","specifics":"stolní hra Zajíci od Ravensburgeru, lego,","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"ccf58a4a-afda-4438-9207-a26a22458ddc","free":true,"children":[{"name":"Melisa","age":10,"gender":"Female","specifics":"chytré hodinky, Lego nebo malovátka,","url":""},{"name":"Nataly","age":12,"gender":"Female","specifics":"chytré hodinky, Lego nebo malovátka, Naty ráda tvoří, mentálně odpovídá mladšímu věku","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"1f23f6c7-cf76-44d5-bab2-4124e2d3c143","free":true,"children":[{"name":"Adéla","age":12,"gender":"Female","specifics":"házenkářský míč, sluchátka bezrátová - malé do ucha","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"67d00b2a-8e0e-48d1-9cd4-20c7a85f8fd9","free":true,"children":[{"name":"Tobiáš","age":5,"gender":"Male","specifics":"Lego - přál by si postavit třeba loď z lega nebo něco takového","url":""},{"name":"Marcel","age":7,"gender":"Male","specifics":"Lego - přál by si postavit třeba loď z lega nebo něco takového","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"1ef5c75c-d604-4474-9bbc-e5186ac09d2b","free":true,"children":[{"name":"Dominik","age":13,"gender":"Male","specifics":"rád lepí plastové modely stavebnice - auta nebo letadla, případně lego pro větší chlapce,","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8bdd6085-be19-4310-8bdf-a9fbdbba688c","free":true,"children":[{"name":"Natálie","age":3,"gender":"Female","specifics":"interaktivní hračka, hračky podporující vývoj v předškolním věku, mentálně mladší, jinak je to pardánice","url":""},{"name":"Melisa","age":2,"gender":"Female","specifics":"interaktivní hračka, jinak je to pardánice","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"cde4d3cc-cd2d-4b3e-8351-100a4425f06e","free":true,"children":[{"name":"Nikolas","age":12,"gender":"Male","specifics":"má rád fotbal, společenskou hru","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"aef75c5e-1014-49d3-a49b-dcec46b91c3b","free":true,"children":[{"name":"Robin","age":11,"gender":"Male","specifics":"mikina, trička vel. XL","url":""},{"name":"Tereza","age":17,"gender":"Female","specifics":"líčení, masky na vlasy, šampony, kosmetika, tričko vel. M","url":""},{"name":"Matyas","age":2,"gender":"Male","specifics":"body s dlouhým rukávem vel. 98, dětská kosmetika","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"7375791b-3ce8-45c1-95c8-5bee6043633c","free":true,"children":[{"name":"Eliška","age":5,"gender":"Female","specifics":"kosmetika - dětská malovátka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"c660bb12-861c-405e-bcdd-3e899a8e115f","free":true,"children":[{"name":"Ivan","age":11,"gender":"Male","specifics":"brankářské oblečení vel. 152/158 fotbal, dres, triko, tepláky, rukavice, cokoliv z toho (oba chlapci jsou skromní, mají radost ze všeho, milují fotbal)","url":""},{"name":"Leon","age":12,"gender":"Male","specifics":"kopačky vel. 42, tričko, dres -cokoliv z toho (oba chlapci jsou skromní, mají radost ze všeho, milují fotbal)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"fef8a696-222f-45ce-92a4-be4b5a46c560","free":true,"children":[{"name":"Matyáš","age":8,"gender":"Male","specifics":"Lego pro větší děti, jinak chlapec rád tvoří","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"41319ad0-ac9e-40c6-a3e9-dcb38efc4634","free":true,"children":[{"name":"Diana","age":8,"gender":"Female","specifics":"panenka, malovátka pro děti","url":""},{"name":"Derin","age":6,"gender":"Male","specifics":"cokoli se Spider-manem","url":""},{"name":"Adrian","age":14,"gender":"Male","specifics":"má rád fobal a play station","url":""},{"name":"Nikola","age":10,"gender":"Female","specifics":"malovátka pro děti, ozdoby do vlasů","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"48ea3ba8-1ed2-42b3-8ee5-5a9302b95fea","free":true,"children":[{"name":"Michal","age":9,"gender":"Male","specifics":"rukavice box 8 velikost, Harry Potter desková hra (box)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"51b40e58-a27c-42b8-a870-862ab7918f67","free":true,"children":[{"name":"Imrich","age":14,"gender":"Male","specifics":"vybavení na ryby","url":""},{"name":"David","age":9,"gender":"Male","specifics":"vybavení na ryby","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"78d5c26b-8f47-40f6-a4bd-5bcd89f987b0","free":true,"children":[{"name":"Adrian","age":7,"gender":"Male","specifics":"cokoli se Spider-manem","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"a261633f-a101-4554-b2ef-932042386752","free":true,"children":[{"name":"Matyáš","age":11,"gender":"Male","specifics":"stolní hra, tvoření - diamantové malování nebo něco podobného","url":""},{"name":"Eliška","age":14,"gender":"Female","specifics":"kosmetika, diamantové malování","url":""},{"name":"Leontýna","age":3,"gender":"Female","specifics":"panenka","url":""},{"name":"Radek","age":15,"gender":"Male","specifics":"voucher na motokáry nabo painball","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"158158c3-9a1a-4e75-8f66-01ac79da02f8","free":true,"children":[{"name":"Miroslav","age":14,"gender":"Male","specifics":"sluchátka k telefonu","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8d87c33e-8b61-47fe-a496-4b6934786cdc","free":true,"children":[{"name":"Claudie","age":14,"gender":"Female","specifics":"kosmetika, poukázka drogerie D&M","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"3134ed35-06ec-4d04-ad56-4c224b6ab076","free":true,"children":[{"name":"Eliáš","age":3,"gender":"Male","specifics":"králík projektor noční oblohy s melodiemi","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"39565c13-5b32-4367-8967-ee4069b66d7d","free":true,"children":[{"name":"Robin","age":4,"gender":"Male","specifics":"králík projektor noční oblohy s melodiemi, mentální postižení","url":""},{"name":"Nikol","age":7,"gender":"Female","specifics":"Albi tužka s knihou","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"ef0bac89-3b7e-4454-bcff-f6429faf5ee5","free":true,"children":[{"name":"Veronika","age":2,"gender":"Female","specifics":"dětský tablet, panenka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"86e0ae8e-392f-45ab-ae9b-1e6843a83624","free":true,"children":[{"name":"Liliana","age":2,"gender":"Female","specifics":"knihy, vývojové hračky","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8d4f89ae-4b03-491e-9990-8df8b05faf6a","free":true,"children":[{"name":"Jaroslav","age":7,"gender":"Male","specifics":"společenské hry","url":""},{"name":"Kristýna","age":17,"gender":"Female","specifics":"kosmetika - dekorativní","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"4caee9bf-7b3c-43a7-b2d4-a72a86f37079","free":true,"children":[{"name":"Sofie","age":7,"gender":"Female","specifics":"sliz, panenka Baby Born","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"ee67ec73-25b2-42fa-8337-170b1e38a9f7","free":true,"children":[{"name":"Hanka","age":13,"gender":"Female","specifics":"Ráda tvoří, hraje fotbal - buď něco na tvoření, nebo třeba tréninkové oblečení... (dres, vel. 158)","url":""},{"name":"Věrka","age":9,"gender":"Female","specifics":"něco na tvoření, puzzle","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"3a83e256-e13d-40ec-bcab-6a9d2ce7f2b9","free":true,"children":[{"name":"Tereza","age":15,"gender":"Female","specifics":"poukaz na kosmetiku do drogerie Rossmann","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"2da5148c-808c-472c-9944-29827e6fabe7","free":true,"children":[{"name":"Pavlína","age":13,"gender":"Female","specifics":"povlečení se Stitchem, oblečení vel. M","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"25262c6a-ade3-4fe7-a73e-c9af1829f729","free":true,"children":[{"name":"Tobiáš","age":1,"gender":"Male","specifics":"Albi tužka s knížkou pro děti od 2 let","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"3796a618-7807-491e-86ad-d92f3ae6892e","free":true,"children":[{"name":"Sebastián","age":17,"gender":"Male","specifics":"kovový organizér, 30 zásuvek","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"fb29f750-6c4b-4b8f-b7ba-24ff2228fc9c","free":true,"children":[{"name":"Erik","age":17,"gender":"Male","specifics":"černé tepláky NIKE S, boty Nike Air Jordan 4 Retro TD White Thunder bíločerné vel. 42,5","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"325a15fa-ebab-4665-ad13-df42ec805cce","free":true,"children":[{"name":"David","age":17,"gender":"Male","specifics":"kosmetika pro muže, kosmetika pro dívky","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8fd567d0-8af2-441e-8112-4a7ae05abdff","free":true,"children":[{"name":"Charlotte","age":5,"gender":"Female","specifics":"nálepky, dětská malovátka, laky na nehty","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"b2b4cea8-19b6-426d-a1dd-97d419e58935","free":true,"children":[{"name":"Robin","age":14,"gender":"Male","specifics":"oblečení velikost S nebo M","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"318d54fd-b383-4041-9516-854af19915e1","free":true,"children":[{"name":"Vanessa","age":6,"gender":"Female","specifics":"puzzle, Play Doh modelína, kreativní sady","url":""},{"name":"Matyáš","age":10,"gender":"Male","specifics":"kamion s dalšími auty","url":""},{"name":"Markéta","age":15,"gender":"Female","specifics":"cokoliv s Hello Kitty","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"574765b8-f9d0-42e7-8b4b-e7a9449bc286","free":true,"children":[{"name":"Sára","age":10,"gender":"Female","specifics":"sada na malování, blok","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"6d9b8e01-e325-45f1-b324-b0280d61cd9b","free":true,"children":[{"name":"Tea","age":3,"gender":"Female","specifics":"blok na malování,pastelky,samolepky","url":""},{"name":"Dejan","age":6,"gender":"Male","specifics":"hračky-spider man,superman,vybavení na ryby","url":""},{"name":"Sam","age":8,"gender":"Male","specifics":"trička vel. 152","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"06f9e69a-d7d2-480f-bb34-2046cb868ad0","free":true,"children":[{"name":"Anna","age":6,"gender":"Female","specifics":"sada na tvoření","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"44c3f505-7a28-49cf-a239-69bccbde5c2a","free":true,"children":[{"name":"Kristiyan","age":17,"gender":"Male","specifics":"fotoaparát, oblečení L, trička, mikina","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"bce391c7-d6ff-4241-8c09-fa6f7fc5e2bd","free":true,"children":[{"name":"Benjamin","age":2,"gender":"Male","specifics":"pastelky, vývojová hračka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"5c663cf4-3ba1-44b9-9722-cbe02c49f60c","free":true,"children":[{"name":"Adam","age":17,"gender":"Male","specifics":"","url":""},{"name":"Míša","age":14,"gender":"Female","specifics":"","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"775f7a80-7917-4729-a240-1fbdac754feb","free":true,"children":[{"name":"Filip","age":6,"gender":"Male","specifics":"obrázky na vystřihování, kreativní hračka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"452bc9d7-267f-49fa-aa2e-e6c8ff4f0ce6","free":true,"children":[{"name":"Magdaléna","age":9,"gender":"Female","specifics":"hraje volejbal, něco kreativního","url":""},{"name":"Matěj","age":12,"gender":"Male","specifics":"začal boxovat","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"a72b0472-77d9-4b25-a054-e866617bceb0","free":true,"children":[{"name":"Sebík","age":5,"gender":"Male","specifics":"kreativní hračka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"287b6c79-ed26-4417-b06b-eb7d04471ab5","free":true,"children":[{"name":"Jan","age":12,"gender":"Male","specifics":"hračka, míč, Spider-Man, Superman, vývojově je mu 5 let","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"fcbec842-ed8f-4ccd-ab63-c80f3881f210","free":true,"children":[{"name":"Petr","age":13,"gender":"Male","specifics":"hračka pro rozvoj, mentální retardace","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"7489d5f3-b77b-4e7c-89de-a79271d4cd54","free":true,"children":[{"name":"Adam","age":9,"gender":"Male","specifics":"auto","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"c8705ca9-fccb-416a-b5de-3f333a231dac","free":true,"children":[{"name":"Lenka","age":13,"gender":"Female","specifics":"potřeby na malování","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"9d98357d-6a18-475d-b2f5-a8072ddff2d6","free":true,"children":[{"name":"Vladimír","age":10,"gender":"Male","specifics":"větší model autobusu nebo trolejbusu","url":""},{"name":"Michael","age":8,"gender":"Male","specifics":"věci na výtvarné tvoření (kancelářské papíry, pastelky, fixy, modelína)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"fc7162d1-3d8b-4522-be91-8a696c47a2e1","free":true,"children":[{"name":"Petr","age":9,"gender":"Male","specifics":"sportovní taška, míč na házenou a sportovní boty vel. 35 vhodné do sálu","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"1e5776cf-1475-4673-8e90-252dc9d67296","free":true,"children":[{"name":"Natália","age":14,"gender":"Female","specifics":"věci na malování (plátno, akrylové barvy, štětce...)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"126f00ad-76c5-4081-81dc-61b94230d148","free":true,"children":[{"name":"Samuel","age":8,"gender":"Male","specifics":"trojhranné (kulaté) silné pastelky, fixy, blok; playstation na TV, případně kovový model auta","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"d6e7b97a-9fe5-459f-b389-8b228c821b1c","free":true,"children":[{"name":"Maruška","age":10,"gender":"Female","specifics":"kosmetika (na vlasy, líčení na oči, makeup, lak na nehty), knížka o přírodních jevech (tornáda, vítr, zemětřesení, tsunami atd.)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"4ca47748-654b-416a-b0d4-118c7cf0f881","free":true,"children":[{"name":"Daniel","age":13,"gender":"Male","specifics":"knížka o rybaření, chlapecké Lego","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8b3cfbf7-fb1c-4b56-a161-0dfd01a44aad","free":true,"children":[{"name":"Mikuláš","age":6,"gender":"Male","specifics":"auto na ovládání, jakákoliv kniha o záhadách vhodná pro děti","url":""},{"name":"Helena","age":8,"gender":"Female","specifics":"stříbrné náušnice, libovolnou stolní hru/hry","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"efe3c14f-eea1-4def-acde-9888fd6611c8","free":true,"children":[{"name":"Diego","age":6,"gender":"Male","specifics":"věci na fotbal (míč, dres vel. 122/128)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"90b1656e-2718-4496-9c60-a566d203f0ef","free":true,"children":[{"name":"Viktorie","age":8,"gender":"Female","specifics":"věci na tvoření - papíry barevné, bambulky, drátky, kamínky, ozdobné lepenky atd., stolní hru","url":""},{"name":"Veronika","age":5,"gender":"Female","specifics":"knížka pohádek, omalovánky, věci na tvoření, barevné papíry, štětce, vodovky, modelína","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"01d0c800-ac5a-487f-9b83-f7124aadda8a","free":true,"children":[{"name":"Laura Melanie","age":3,"gender":"Female","specifics":"leporela s říkadly a jednoduchými pohádkami","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"8cce0071-c926-4f8c-af45-e09eddc6fcc1","free":true,"children":[{"name":"Fabián Adolf","age":10,"gender":"Male","specifics":"cokoli fotbalového, tréninkové oblečení","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"4594a521-bee7-40c9-a671-02466cc51a76","free":true,"children":[{"name":"Marta","age":15,"gender":"Female","specifics":"dekorativní kosmetika","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"84dc8345-9f53-47b7-b38d-d1dfb6386bdf","free":true,"children":[{"name":"Adéla","age":4,"gender":"Female","specifics":"hračky podporující vývoj v předškolním věku","url":""},{"name":"Natálie","age":12,"gender":"Female","specifics":"hygienické potřeby dle věku, kosmetika, povlečení","url":""},{"name":"David","age":17,"gender":"Male","specifics":"hygienické potřeby dle věku, kosmetika, povlečení","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"333ca0fc-b893-4aa9-b498-465a99cef73a","free":true,"children":[{"name":"Jonáš","age":4,"gender":"Male","specifics":"hračka odpovídající věku","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"056dc51c-e781-4df0-afc3-2b965a9d3769","free":true,"children":[{"name":"Samuel","age":5,"gender":"Male","specifics":"hasičské auto na baterky, dětský kostým hasiče, pohádková knížka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"a6ab76b3-d8e9-4f66-ad68-a9b3f404b7ee","free":true,"children":[{"name":"Pavel","age":13,"gender":"Male","specifics":"Lego pro velkého chlapce, sportovec, hraje fotbal, florbal","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"f091dae1-fd15-47dc-aa5a-156d9331760f","free":true,"children":[{"name":"Eliška","age":13,"gender":"Female","specifics":"kreativní sada - tvoření, malování, kosmetika","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"f477cab8-4769-4f17-b394-e0282c6545d7","free":true,"children":[{"name":"Adéla","age":13,"gender":"Female","specifics":"lego, kosmetika","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"6fc0bbe5-7285-4dc2-a248-0b0083dcbcc6","free":true,"children":[{"name":"Martin","age":17,"gender":"Male","specifics":"rybářská tématika - kniha apod,","url":""},{"name":"Tereza","age":15,"gender":"Female","specifics":"kosmetika, klidně také poukaz do drogerie","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"54d839f6-45a2-4ab2-ab32-62ea041f4dbf","free":true,"children":[{"name":"Tomáš","age":15,"gender":"Male","specifics":"poukázka na sport. vybavení, stolní hra","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"94e2c713-600b-4731-a311-2716b16ab046","free":true,"children":[{"name":"Laura","age":5,"gender":"Female","specifics":"stavebnice, Barbie, dívčí Lego","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"0f1a0643-2f2b-4d05-b205-7244b3efdb46","free":true,"children":[{"name":"Jaroslava","age":17,"gender":"Female","specifics":"kuchařské knihy","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"43302988-e7f8-42f4-a6de-e35ef80169f2","free":true,"children":[{"name":"Aurelia","age":5,"gender":"Female","specifics":"panenka Baby Born","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"d4534db3-806d-4757-bfd6-e8bb43c1971c","free":true,"children":[{"name":"Anna","age":11,"gender":"Female","specifics":"velký plyšový medvěd (dívka má vývojovou dysfázii, ADHD a LMR), má ráda plyšáky","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"86007d99-409a-429f-a8cf-0e086ba1cb7d","free":true,"children":[{"name":"Kristián","age":13,"gender":"Male","specifics":"koloběžka s malými kolečky (chce jezdit ve skateparku, dělat triky, skákat)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"63ca790f-ba2c-4cc6-912d-640a48eedca6","free":true,"children":[{"name":"Daniel Ricardo","age":11,"gender":"Male","specifics":"fotbalový dres vel. 164, helma na kolo (vel. hlavy 56 cm)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"1279b1f8-86b4-4500-aa23-f0f503db8614","free":true,"children":[{"name":"Josef","age":16,"gender":"Male","specifics":"Lego Technic auto","url":""},{"name":"Matyáš","age":12,"gender":"Male","specifics":"kniha Harry Potter a vězeň z Azkabanu , Lego Harry Potter","url":""},{"name":"Andreas","age":8,"gender":"Male","specifics":"desková hra","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"7c42279f-23b1-4a17-a08c-569694060b61","free":true,"children":[{"name":"Natálie","age":6,"gender":"Female","specifics":"Lego tematika Harry Potter (ne Dobby)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"fb8d27b9-5098-4531-9019-1ec4016edbe4","free":true,"children":[{"name":"Lukáš","age":16,"gender":"Male","specifics":"parfém Calvin Klein Obssesion Night pro muže","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"e98765db-ca35-45bb-84e0-2a16c9e459d0","free":true,"children":[{"name":"Emma","age":9,"gender":"Female","specifics":"Labubu, kniha kouzelné čtení Byl jednou život","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"c0883f83-7d17-4900-a4f5-d51514f139f8","free":true,"children":[{"name":"Tomáš","age":15,"gender":"Male","specifics":"balíček pánské kosmetiky, pánská helma na kolo","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"d65eac84-46f1-4b3c-85f3-42c21c0b0140","free":true,"children":[{"name":"Rozárie","age":5,"gender":"Female","specifics":"kočárek pro panenky + panenka","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"3fe31bc3-9d6d-4cda-a587-6caae6b31719","free":true,"children":[{"name":"Mario","age":4,"gender":"Male","specifics":"dětská koloběžka pro 4 leté dítě (ideálně se svítícími kolečky)","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"5abe2c35-5624-40a6-ac05-8f8ed104d505","free":true,"children":[{"name":"Věra","age":6,"gender":"Female","specifics":"chodí na mažoretky, roztleskávačky, ale ocení cokoliv","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"a65ab6f5-56b4-43c2-8e4a-06b7f57f44fb","free":true,"children":[{"name":"Miroslav","age":8,"gender":"Male","specifics":"Lego","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"0c361be8-a773-43d4-838e-a646469c62e5","free":true,"children":[{"name":"Gabriela","age":4,"gender":"Female","specifics":"parádnice - korálky, sponky, dětské malování","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"16535d6a-5e6e-4db0-8ad8-4e2bfee25643","free":true,"children":[{"name":"Vojtík","age":2,"gender":"Male","specifics":"stavebnice","url":""},{"name":"Kája","age":12,"gender":"Female","specifics":"kosmetika, prostředky na vlasy, doplňky do vlasů","url":""},{"name":"Majda","age":15,"gender":"Female","specifics":"kosmetika, prostředky na vlasy, doplňky do vlasů","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"95ba36e3-bd0b-44f3-b22a-662b5dd971e7","free":true,"children":[{"name":"Sebík","age":13,"gender":"Male","specifics":"Lego","url":""}],"placeId":"p0002"},{"centerId":"c0004","id":"f62ee220-031b-4e27-a93e-1ac32216a89a","free":true,"children":[{"name":"Dan","age":16,"gender":"Male","specifics":"Konec prokrastinace - kniha, kosmetika - péče o vlasy, pleť","url":""}],"placeId":"p0002"},{"centerId":"c0006","id":"6b9994a9-3dc6-4ad0-9f9d-4e4b71b25a9a","free":true,"children":[{"name":"Nikola","age":7,"gender":"Female","specifics":"jídelní židlička","url":"Jídelní židlička 2v1 TUMMIE"}],"placeId":"p0001"},{"centerId":"c0006","id":"32407f38-f0f7-4bdb-9ea6-9bb95f6f93e2","free":true,"children":[{"name":"Varvara","age":5,"gender":"Female","specifics":"masážní pistole","url":"https://www.benu.cz/gymbeam-massage-gun-vi-black-masazni-pistole"}],"placeId":"p0001"},{"centerId":"c0006","id":"1517afde-8794-4ae5-a48e-6a3b02bd7ed4","free":true,"children":[{"name":"Inna","age":4,"gender":"Female","specifics":"Lego Duplo - interaktivní vláček","url":"https://www.sparkys.cz/lego-duplo-10428-velky-interaktivni-komunitni-vlacek/?gad_source=1&gad_campaignid=23088171581&gbraid=0AAAAADlY1HHDxlk8dN1Cl8Kj8mknxjDyU&gclid=CjwKCAjwup3HBhAAEiwA7euZunUlXqhadk1Fx2LU2CSKav3pQXNuyXoMhAicOpxLqIJu0qhu-8aG8BoCTlQQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0006","id":"28eb989e-f010-4413-b326-9e20ad9aaf53","free":true,"children":[{"name":"Adam","age":4,"gender":"Male","specifics":"Velký interaktivní komunitní vláček","url":"https://www.alza.cz/hracky/lego-duplo-10428-velky-interaktivni-komunitni-vlacek-d12690108.htm?kampan=adwhr_Hracky_pla_all_top-produkty_rh-top-produkty-lego_c_9196664___LO10428_760235296028_~180145915663~&gad_source=1&gad_campaignid=22711402754&gbraid=0AAAAAD2xsm7N9iNAOHQCq72WY2sQJOJiu&gclid=CjwKCAjwxrLHBhA2EiwAu9EdMy3CIw9831WASQmpZWTuwQpW0VmFtMKUXpmtnRdGWx65ReQTyXptlhoCF-kQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0006","id":"5c6b5da6-b1f0-4bbe-a16f-a58b8bc2f5b3","free":true,"children":[{"name":"Jakub","age":4,"gender":"Male","specifics":"magnetická stavebnice","url":"EDUCA Magnetická stavebnice Magnetics 83 díků - - Megaknihy.cz"}],"placeId":"p0001"},{"centerId":"c0006","id":"da747cb3-f37b-4d6c-b755-80a6fc021728","free":true,"children":[{"name":"Michal","age":8,"gender":"Male","specifics":"dětský fotoaparát","url":"Kidizoom Duo MX 5.0 modrý - Dětský fotoaparát | Alza.cz"}],"placeId":"p0001"},{"centerId":"c0006","id":"f9b86deb-ca3a-456a-876e-693f1f975ad0","free":true,"children":[{"name":"Emma","age":2,"gender":"Female","specifics":"magnetická stavebnice","url":"https://www.mamyvrejzi.eu/connetix-tiles-magneticka-stavebnice-102-ks/"}],"placeId":"p0001"},{"centerId":"c0006","id":"ae02a44e-568c-4c9d-94a6-794dc02be052","free":true,"children":[{"name":"Taťána","age":6,"gender":"Female","specifics":"Albi kniha Byl jednou jeden život","url":"https://albi.cz/kniha-byl-jednou-jeden-zivot/"}],"placeId":"p0001"},{"centerId":"c0006","id":"c38f46cc-6a61-4999-9739-1b97e5a1bec1","free":true,"children":[{"name":"Isabella","age":3,"gender":"Female","specifics":"Nukido dětský stan","url":"https://www.alza.cz/hracky/nukido-detsky-stan-nk-406-ruzovy-d12519381.htm?evt=ac&pos=2&sqid=LuigisBox_fe71b343-016a-4887-9524-a7651f065cca"}],"placeId":"p0001"},{"centerId":"c0006","id":"e5ddc599-285d-4ce1-8ff1-ac3ee5663111","free":true,"children":[{"name":"Michal","age":2,"gender":"Male","specifics":"trampolína","url":"https://www.sportago.cz/sportago-whee-jumping-trampolina-127-cm-zelena"},{"name":"Terezka","age":3,"gender":"Female","specifics":"trampolína","url":""}],"placeId":"p0001"},{"centerId":"c0006","id":"08f338a5-1ce1-48c2-9214-770f819ced0f","free":true,"children":[{"name":"Maxmilián","age":3,"gender":"Male","specifics":"FCH prolézačka 5v1","url":"https://www.kaufland.cz/product/536882925/?search_value=fch+prol%C3%A9za%C4%8Dka+5+v+1+lezeck%C3%BD+troj%C3%BAheln%C3%ADk"}],"placeId":"p0001"},{"centerId":"c0007","id":"5bf76ba2-2af3-4b59-b9ce-12504448e769","free":false,"children":[{"name":"Davídek","age":5,"gender":"Male","specifics":"autodráha Tlapková Patrola","url":"https://m.alza.cz/EN/toys/carrera-first-63032-paw-patrol-d5669684.htm?loginSuccess=1"}],"placeId":"p0004","chosenCenterId":"c0007","contact":{"name":"Tomas Tester","email":"tomas@metzovi.net"}},{"centerId":"c0007","id":"a245e852-65a5-4243-a669-01ff024ef3c4","free":false,"children":[{"name":"Maruška","age":6,"gender":"Female","specifics":"Lego friends","url":"https://m.alza.cz/EN/toys/lego-friends-42666-cats-birthday-party-and-tree-house-d12914515.htm"}],"placeId":"p0004","chosenCenterId":"c0007","contact":{"name":"Tomas Metz","email":"tomas@metzovi.net"}},{"centerId":"c0007","id":"9e96a92b-bf12-40fc-a5fa-87a941988e4b","free":false,"children":[{"name":"Martínek","age":6,"gender":"Male","specifics":"Lego cars","url":"https://m.alza.cz/EN/toys/lego-speed-champions-77244-racing-car-mercedes-amg-f1-w15-d12707012.htm"}],"placeId":"p0004","chosenCenterId":"c0007","contact":{"name":"Tom Metz","email":"tomas@metzovi.net"}},{"centerId":"c0007","id":"4ebc4d80-f074-4458-be65-a3b587ac1b01","free":false,"children":[{"name":"Tobík","age":6,"gender":"Male","specifics":"piánko","url":"https://m.alza.cz/hracky/lexibook-mini-elektricke-piano-s-mikrofonem-a-31-sviticimi-klavesami-pro-snadne-uceni-d6217735.htm"}],"placeId":"p0004","chosenCenterId":"c0007","contact":{"name":"Tom Metz","email":"tomas@metzovi.net"}},{"centerId":"c0007","id":"ae0825ab-e121-488d-acd8-7c3d762867f6","free":false,"children":[{"name":"Mareček","age":5,"gender":"Male","specifics":"bing","url":"https://www.alza.cz/hracky/bing-plys-jumbo-50-cm-d6379399.htm?o=2"}],"placeId":"p0004","chosenCenterId":"c0007","contact":{"name":"Tom","email":"tomas.metz@gmail.com"}},{"centerId":"c0007","id":"cffd25e6-d7b5-40c8-a178-4ca48cbf6924","free":true,"children":[{"name":"Tomášek","age":6,"gender":"Male","specifics":"albi tužka","url":"https://m.alza.cz/hracky/kouzelne-cteni-2-0-albi-tuzka-zviratka-na-statku-d13091633.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"d7045793-d4ab-49e6-889a-a2d431d4c7e1","free":true,"children":[{"name":"Miuška","age":5,"gender":"Female","specifics":"úklidový vozík","url":"https://m.alza.cz/blackview-tab-50-kids?dq=12273169&loginSuccess=1"},{"name":"Míša","age":3,"gender":"Male","specifics":"vláčkodráha","url":"https://www.alza.cz/hracky/woody-vlackodraha-osmicka-s-el-masinou-d355894.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"bcf77925-726e-42d7-9034-8a6e6a2c8fc2","free":true,"children":[{"name":"Honzík","age":6,"gender":"Male","specifics":"dětský tablet","url":"https://m.alza.cz/blackview-tab-50-kids?dq=12273169&loginSuccess=1"}],"placeId":"p0004"},{"centerId":"c0007","id":"21d9c4b7-5ba4-4b33-9615-3ff6eaa10dc7","free":true,"children":[{"name":"Nicolásek","age":1,"gender":"Male","specifics":"vibrující vydra","url":"https://m.alza.cz/hracky/zklidnujici-vydra-s-melodiemi-d5639541.htm?evt=ac&pos=1&sqid=LuigisBox_8be87e35-9d56-4745-b81d-d723169c60f2"}],"placeId":"p0004"},{"centerId":"c0007","id":"5da11726-d6ec-4160-b4e1-43012754eda8","free":true,"children":[{"name":"Viktorka","age":2,"gender":"Female","specifics":"Mých 100 slovíček","url":"https://m.alza.cz/hracky/mych-100-slovicek-d5697549.htm?evt=ac&pos=2&sqid=LuigisBox_8be87e35-9d56-4745-b81d-d723169c60f2#reviews"},{"name":"Paťka","age":4,"gender":"Female","specifics":"buddy toys","url":"https://m.alza.cz/sport/buddy-toys-bgp-5011-master-motor-d7171048.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"412c2ea6-89ec-4cef-b78f-ad70f9ffa465","free":true,"children":[{"name":"Anička","age":5,"gender":"Female","specifics":"tablet","url":"https://m.alza.cz/oukitel-ot6-16gb-64gb-gray-d12316761.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"b7c667a1-ed52-4825-902f-73a76c98f3d2","free":true,"children":[{"name":"Milánek","age":4,"gender":"Male","specifics":"auto","url":"https://www.alza.cz/hracky/wiky-sklapec-rc-na-dalkove-ovladani-29-cm-d12793880.htm?o=39"}],"placeId":"p0004"},{"centerId":"c0007","id":"9f1e8660-8267-427c-9d0b-710f100213c7","free":true,"children":[{"name":"Martínek","age":3,"gender":"Male","specifics":"plastový domeček","url":"https://m.alza.cz/hracky/dolu-zahradni-domecek-d12301957.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"b24497d7-6721-4c7f-ab6c-50a26c68afc7","free":true,"children":[{"name":"Viktorka","age":3,"gender":"Female","specifics":"dřevěný obchod","url":"https://www.alza.cz/hracky/melissa-doug-dreveny-prodejni-automat-d12398410.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"bd569fa7-8bd4-4036-b409-04acfaf7f1aa","free":true,"children":[{"name":"Vítek","age":4,"gender":"Male","specifics":"piánko","url":"https://www.alza.cz/hracky/elineli-detske-piano-drevene-bile-d13003462.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"78ded18f-4985-4c11-9140-32fb1fed4f66","free":true,"children":[{"name":"Honzík","age":5,"gender":"Male","specifics":"Albi tužka","url":"https://www.alza.cz/hracky/kouzelne-cteni-2-0-albi-tuzka-pohadkove-uceni-d13055973.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"b54d3dda-43a4-4498-a159-c59068fbbb27","free":true,"children":[{"name":"Klárka","age":5,"gender":"Female","specifics":"dřevěná kuchyňka","url":"https://www.alza.cz/hracky/aga4kids-drevena-kuchynka-mr6078-d7917948.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"5e5ce464-f962-4663-b977-e493c37a2c7a","free":true,"children":[{"name":"Terezka","age":4,"gender":"Female","specifics":"trampolína","url":"https://www.alza.cz/sport/aga-sport-top-trampolina-180-cm-svetle-modra-ochranna-sit-d12456535.htm?o=19"}],"placeId":"p0004"},{"centerId":"c0007","id":"7d6e1bc8-2d05-41b1-81b5-1ccd24e44d20","free":true,"children":[{"name":"Kubík","age":5,"gender":"Male","specifics":"trampolína","url":"https://www.alza.cz/sport/sedco-hexagon-122-cm-cerna-oranzova-d12448345.htm"}],"placeId":"p0004"},{"centerId":"c0007","id":"37e3a8ad-3eed-4252-9d25-b8f1e256151e","free":true,"children":[{"name":"Emmička","age":2,"gender":"Female","specifics":"mluvící medvěd","url":"https://www.alza.cz/hracky/alltoys-pohadkovy-medvidek-max-d12620508.htm?o=56"}],"placeId":"p0004"},{"centerId":"c0007","id":"1125b915-59a8-471f-a8d2-de1ecb4101c2","free":true,"children":[{"name":"Kristýnka","age":5,"gender":"Female","specifics":"Albi tužka","url":"https://www.alza.cz/hracky/kouzelne-cteni-2-0-albi-tuzka-zviratka-v-zoo-r50-d7201188.htm"},{"name":"Rozárka","age":3,"gender":"Female","specifics":"dětský tablet","url":"https://www.alza.cz/blackview-tab-a5-kids?dq=12680975"}],"placeId":"p0004"},{"centerId":"c0001","id":"5547e648-391d-4dd9-a4fc-f71ea8b81abf","free":true,"children":[{"name":"Isabel","age":9,"gender":"Female","specifics":"ráda vyrábí z korálků","url":""},{"name":"Rafael","age":8,"gender":"Male","specifics":"knížky logopedie","url":""},{"name":"Miky","age":8,"gender":"Male","specifics":"Lego","url":""},{"name":"Petr","age":13,"gender":"Male","specifics":"mobil - může být starší, ale funkční (měl tlačítkový, ale ve škole mu ho omylem rozšlápli spolužáci)","url":""},{"name":"Jana","age":12,"gender":"Female","specifics":"kreslení, malování (i na textil, na trička), animace na počítači, dějiny hudby a její skládání, filatelie, zvířata; kvůli zrakovému postižení by chtěla mobil na focení záznamů ze školní tabule","url":""},{"name":"Anna","age":9,"gender":"Female","specifics":"zvířata, výlety, aktivity v přírodě, vaření, focení, chce být veterinářkou","url":""},{"name":"Dorotka","age":5,"gender":"Female","specifics":"má ráda procházky, přírodu, zvířata, tančí balet, ráda skládá puzzle a hraje si s plastovými figurkami (hlavně zvířat)","url":""}],"placeId":"p0003"},{"centerId":"c0003","id":"7c76ef99-3545-45a0-941e-8cd145ab311c","free":true,"children":[{"name":"Natálka","age":13,"gender":"Female","specifics":"dívčí zimní bunda vel. 164","url":"https://www.sinsay.com/cz/cz/zateplena-bunda-s-kapuci-526ez-gld"}],"placeId":"p0001"},{"centerId":"c0003","id":"19a16805-1ce8-4fa2-8497-68080159a0a3","free":true,"children":[{"name":"Ivanka","age":8,"gender":"Female","specifics":"oboustranné fixy","url":"https://allegro.cz/nabidka/fixy-48-ks-popisovace-fixy-oboustranna-vodni-sada-17551894200?context=e0076f5cfa743c2ec6a7d8b2606cfe368e3f02c277e00f4e21122a7d79187c157cacfad97cd54abec947756ce06995c3accff5bc000b8ba0e1dcc489d5baff0b9dc50ccae28d43d51b62b1f15c47297829cd5b376e028a793d9926ac79e48f9cebb0af9b1ff68652bb7d82a9001b7711b81779aabac3e0bba1eaa33e553ab57bf556d761cfc1bd696aa49f46a76923e2&sellerHasChanged=false&fromVariant=17551964681"}],"placeId":"p0001"},{"centerId":"c0003","id":"185e36c6-0352-40ea-90bd-57cdfcd5a55f","free":true,"children":[{"name":"Antonio","age":7,"gender":"Male","specifics":"dětské chlapecké hodinky","url":"https://allegro.cz/produkt/skmei-detske-hodinky-6q3arafht1s-f225769d-6733-4104-8020-a324c22deabb?offerId=12428205457"}],"placeId":"p0001"},{"centerId":"c0003","id":"c8615b94-5c93-46f5-8af1-fdd75d8f4d5f","free":true,"children":[{"name":"Jennifer","age":9,"gender":"Female","specifics":"kosmetická sada","url":"https://allegro.cz/produkt/darkova-sada-s-make-up-kosmetikou-pro-zeny-zmile-kufrik-2024-202c01cf-96e5-4f02-8f50-1e514fe1a1c6?offerId=17894075557"}],"placeId":"p0001"},{"centerId":"c0003","id":"c4c1beee-f5eb-488a-96c5-9aa7128a408d","free":true,"children":[{"name":"Róza","age":10,"gender":"Female","specifics":"kosmetická sada","url":"https://allegro.cz/produkt/sada-make-up-malby-kosmetika-make-up-kufrik-pokladu-laky-cc126612-3fc0-4fe8-a6b8-a06eb40ea9f1?offerId=16654665927"}],"placeId":"p0001"},{"centerId":"c0003","id":"23175816-57b8-4ed0-af78-d7b8e3e097bd","free":true,"children":[{"name":"Samík","age":9,"gender":"Male","specifics":"sluchátka","url":"https://www.alza.cz/sencor-sep-710bt-cerna-d6285864.htm?kampan=adwav_audio-video_pla_all_rh-top-semaphore-rh-top-semaphore_c_1003706___683053454765_~155457934999~&gad_source=1&gad_campaignid=20814898680&gbraid=0AAAAAD2xs"}],"placeId":"p0001"},{"centerId":"c0003","id":"49ee4e51-1415-4101-b4ca-4de523bcb906","free":true,"children":[{"name":"Karolínka","age":6,"gender":"Female","specifics":"pejsek na vodítku","url":"https://allegro.cz/produkt/interaktivni-pejsek-husky-na-voditku-plysovy-chodi-steka-merda-ce-3-1cdb2177-2630-4bc0-933f-4f8dfebbf23f?offerId=17652635316&utm_feed=712e6653-4749-4512-b084-b6e297fc9e0b&utm_source=google&utm_medium=cpc&utm_campaign=CZ%3EKids%3EToys%3E3P%3EPMAX&ev_campaign_id=20039130682&gad_source=1&gad_campaignid=20039131828&gbraid=0AAAAApZ4Y9QGfnE1pK6RvuWP9LaqaQWLR&gclid=CjwKCAjwu9fHBhAWEiwAzGRC_5N_6c_PUaRXyZtoAotKFFnwNckZ4LEiwz2kaTl985tTtIhWIcxvnxoC8WMQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"11b804bb-c8b9-4c32-9832-9192c3a63edb","free":true,"children":[{"name":"Kristián","age":9,"gender":"Male","specifics":"auto na ovládání","url":"https://allegro.cz/produkt/auto-na-dalkove-ovladani-auticko-rc-rychly-odolny-velky-volant-ecb1a376-31fe-422f-a98f-8af4e91c693f?offerId=17144050233&utm_feed=712e6653-4749-4512-b084-b6e297fc9e0b&utm_source=google&utm_medium=cpc&utm_campaign=CZ%3EKids%3EToys%3E3P%3EPMAX&ev_campaign_id=20039130682&gad_source=1&gad_campaignid=20039131828&gbraid=0AAAAApZ4Y9QGfnE1pK6RvuWP9LaqaQWLR&gclid=CjwKCAjwu9fHBhAWEiwAzGRC_zo7qWQQApMjYChO33cnfxFvHCeb1KqOu4X3RywrA21lqxPl3Dfe5BoCaDwQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"dc75ebed-27d5-4459-9995-22a8c18b3a34","free":true,"children":[{"name":"Honzík","age":7,"gender":"Male","specifics":"auto na ovládání","url":"https://allegro.cz/produkt/auto-na-dalkove-ovladani-auticko-rc-rychly-odolny-velky-volant-ecb1a376-31fe-422f-a98f-8af4e91c693f?offerId=17144050233&utm_feed=712e6653-4749-4512-b084-b6e297fc9e0b&utm_source=google&utm_medium=cpc&utm_campaign=CZ%3EKids%3EToys%3E3P%3EPMAX&ev_campaign_id=20039130682&gad_source=1&gad_campaignid=20039131828&gbraid=0AAAAApZ4Y9QGfnE1pK6RvuWP9LaqaQWLR&gclid=CjwKCAjwu9fHBhAWEiwAzGRC_zo7qWQQApMjYChO33cnfxFvHCeb1KqOu4X3RywrA21lqxPl3Dfe5BoCaDwQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"c049f5eb-765c-4902-9adb-a794310a6eaf","free":true,"children":[{"name":"Lili","age":8,"gender":"Female","specifics":"kosmetická sada","url":"https://allegro.cz/produkt/kufrik-na-kosmetiku-make-up-pro-deti-9c06b835-b87c-4422-8710-efe012be009e?offerId=17353733980"}],"placeId":"p0001"},{"centerId":"c0003","id":"c936d1a7-e4e0-44b6-bf83-168293675a6d","free":true,"children":[{"name":"Adélka","age":10,"gender":"Female","specifics":"akrylové fixy","url":"https://allegro.cz/produkt/fixy-zree-100-ks-36618857-4e5f-4751-a934-71c16524610e?offerId=17858248177"}],"placeId":"p0001"},{"centerId":"c0003","id":"f2e29c11-81ea-4e4a-ac76-8f431f7dc56e","free":true,"children":[{"name":"Dominik","age":7,"gender":"Male","specifics":"auto - kamion","url":"https://allegro.cz/produkt/obrovsky-tir-autoprepravnik-kamion-s-vystrelovacem-57-cm-7-aut-stavebni-vozidla-6095f625-3e0a-4280-99b1-3affbf46fd46?offerId=17954598210"}],"placeId":"p0001"},{"centerId":"c0003","id":"f34737dd-11a3-4075-8f3d-0824dd5e8979","free":true,"children":[{"name":"Andrey","age":11,"gender":"Male","specifics":"koloběžka","url":"https://allegro.cz/produkt/dvoukolova-kolobezka-spartan-sp23093-zelena-17b539c5-5aa4-467d-b09e-cdc9ebca1bed?offerId=17189994121"}],"placeId":"p0001"},{"centerId":"c0003","id":"df8bac8c-fcbf-4e16-8d0b-94a11e3c7659","free":true,"children":[{"name":"Tadeáš","age":10,"gender":"Male","specifics":"fotbalový míč","url":"https://allegro.cz/produkt/fotbalovy-mic-nike-academy-team-ims-cu8047-velikost-100-vel-3-a2409b8e-2842-4b56-9f07-99f1e66786fd?offerId=14018216263"}],"placeId":"p0001"},{"centerId":"c0003","id":"80003336-e214-4fe2-bd85-61881727ae2a","free":true,"children":[{"name":"Milánek","age":7,"gender":"Male","specifics":"fotbalový míč","url":"https://allegro.cz/produkt/fotbalovy-mic-nike-academy-team-ims-cu8047-velikost-100-vel-3-a2409b8e-2842-4b56-9f07-99f1e66786fd?offerId=14018216263"}],"placeId":"p0001"},{"centerId":"c0003","id":"e486a852-ceb4-4eed-8da1-f7db0cf28014","free":true,"children":[{"name":"Maruška","age":6,"gender":"Female","specifics":"česací hlava","url":"https://allegro.cz/produkt/barbie-barbie-stylingova-hlava-pro-blond-vlasy-hmd88-53b2bf44-beba-4009-9da7-e9187093d002?offerId=17665843431"}],"placeId":"p0001"},{"centerId":"c0003","id":"72e1187d-32c6-475a-b921-03003cd1f6ce","free":true,"children":[{"name":"Evelin","age":7,"gender":"Female","specifics":"panenka Barbie","url":"https://allegro.cz/produkt/barbie-extra-v-oblecku-do-snehu-grn27-99262121-edd7-4349-aad9-a027908b7df1?offerId=17837368214"}],"placeId":"p0001"},{"centerId":"c0003","id":"bc961b35-6b46-4b9d-85c0-d17fa9140060","free":true,"children":[{"name":"Nikolas","age":12,"gender":"Male","specifics":"sedací vak modrý nebo tyrkysový","url":"https://allegro.cz/produkt/agami-sedaci-vak-xxxl-podnoznik-e850abca-b28e-4cd2-b541-c14d595005cb?offerId=14491838462"}],"placeId":"p0001"},{"centerId":"c0003","id":"c81ece59-c216-43bf-a176-bf798a539fcf","free":true,"children":[{"name":"Krystýnka","age":9,"gender":"Female","specifics":"panenka Barbie","url":"https://allegro.cz/produkt/brb-hra-s-vlasy-fialova-saty-jdc86-wb6-35241a26-e5f5-4aee-9e77-5ffe29f01284?offerId=17249814673"}],"placeId":"p0001"},{"centerId":"c0003","id":"60832a92-02d4-4d7c-b57d-ff12ffd72862","free":true,"children":[{"name":"Gabrielka","age":8,"gender":"Female","specifics":"panenka Barbie","url":"https://allegro.cz/produkt/mattel-barbie-a-dotek-kouzla-panenka-malibu-se-2-mazlicky-jcw48-8c32da24-8f87-4962-8459-5e84d367c850?offerId=16464026346"}],"placeId":"p0001"},{"centerId":"c0003","id":"55230cf9-8639-448e-b817-6fb1b9599f6d","free":true,"children":[{"name":"Robert","age":12,"gender":"Male","specifics":"sedací vak zelený","url":"https://allegro.cz/produkt/agami-sedaci-vak-xxxl-podnoznik-e850abca-b28e-4cd2-b541-c14d595005cb?offerId=14491838462"}],"placeId":"p0001"},{"centerId":"c0003","id":"99f09c5e-6298-404a-8d6a-c0a872eebebd","free":true,"children":[{"name":"Nikolas","age":12,"gender":"Male","specifics":"sluchátka","url":"https://allegro.cz/produkt/bezdratova-sluchatka-do-usi-blow-btx700-anc-bluetooth-cerna-cbb1b308-7238-4059-abc9-57c6b2f4c851?offerId=16169780731"}],"placeId":"p0001"},{"centerId":"c0003","id":"6fd18042-32c1-4435-b875-e155927fe2d1","free":true,"children":[{"name":"Daneček","age":8,"gender":"Male","specifics":"auto na ovládání","url":"https://allegro.cz/produkt/auto-na-dalkove-ovladani-auticko-rc-rychly-odolny-velky-volant-ecb1a376-31fe-422f-a98f-8af4e91c693f?offerId=17144074862"}],"placeId":"p0001"},{"centerId":"c0003","id":"cac657da-588f-4919-8d29-cbcf3f9206d6","free":true,"children":[{"name":"Honzík","age":8,"gender":"Male","specifics":"Labubu","url":"https://allegro.cz/produkt/nejnovejsi-specialni-vzacny-model-labu-bu-monster-22-cm-roztomily-privesek-s-klicem-z-rady-taska-49409bf4-8904-41e0-99f0-c82da9925e2a?offerId=1790459519"}],"placeId":"p0001"},{"centerId":"c0003","id":"05a734ab-5c37-4151-b4fc-4ca360cf0b06","free":true,"children":[{"name":"Tedík B.","age":4,"gender":"Male","specifics":"kufr Warner bros","url":"https://share.google/ZXaKUMWMyl1m6Vk6U \r"}],"placeId":"p0001"},{"centerId":"c0003","id":"7ceb09c4-ea2a-40f4-b295-00988b3d4254","free":true,"children":[{"name":"Filip C.","age":12,"gender":"Male","specifics":"fotbalový míč","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"91708d03-f190-4d18-ab7a-5dba7382059a","free":true,"children":[{"name":"Sára C.","age":17,"gender":"Female","specifics":"sada korálků na tvoření (drobné skleněné korálky)","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"b040f2f9-feba-4c4e-aef9-611881168fa1","free":true,"children":[{"name":"Natálie H.","age":5,"gender":"Female","specifics":"černá stolní lampa","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"3577fab7-fa3b-464f-b020-9cf3caff3d20","free":true,"children":[{"name":"David J.","age":15,"gender":"Male","specifics":"mikina s kapucí zateplená velikost M","url":"https://www.altisport.cz/panske-mikiny/panska-hrejiva-mikina-alpine-pro-loneb-mswb374-cerna-velikost-m"}],"placeId":"p0001"},{"centerId":"c0003","id":"bb238a3d-4830-4fb0-beea-cb1f7c7f9511","free":true,"children":[{"name":"Karolína J.","age":17,"gender":"Female","specifics":"hračky pro kočku","url":"https://www.chytreprodukty.cz/p/kartonove-skrabadlo-3v1-pro-kocky?utm_source=tanganica&utm_medium=cpc&utm_campaign=tghecf68de75af9e047c820a3d1051d86502983543b5179cbc75da4ad2e8a7f3cab&utm_term=EAIaIQobChMIo-KM5Y-1kAMVtq2DBx1OwxpkEAQYBiABEgL4W_D_BwE&gad_source=1"}],"placeId":"p0001"},{"centerId":"c0003","id":"963c314d-c7e2-41d0-ac70-ab5f03e27705","free":true,"children":[{"name":"Lili K.","age":10,"gender":"Female","specifics":"vodovky, tempery, pastelky","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"ceebb6f2-f9d4-4fec-a754-f9a5c3f0cbc2","free":true,"children":[{"name":"Denis K.","age":8,"gender":"Male","specifics":"Lego city červený autobus","url":"https://www.megaknihy.cz/nezarazeno/4724524-lego-city-60407-cerveny-dvoupodlazni-vyhlidkovy-autobus.html?utm_si=RFlidjRTZUc2TkRjeU5EVXlORFEzTWpRMU1qUT0%3D&matchtype=&network=x&device=c&creative=&keyword=&placement=&param1=&param2=&adposition=&campaignid=17364182571&adgroupid=&feeditemid=&targetid=&loc_physical_ms=9207135&loc_interest_ms=&searchtype=&gad_source=1&gad_campaignid=17364190527&gbraid=0AAAAADp5MlbpRKFKff-0RdnQwlE-E4Q-C&gclid=CjwKCAjw3tzHBhBREiwAlMJoUtkB3UQB7Jpxdldtz9PeBIhrL-2SvwWjImjnXtA8yd34AWCM4bDB_xoC4XwQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"504581f9-a0c2-456d-af87-4a48d6861b8d","free":true,"children":[{"name":"Tomáš M.","age":8,"gender":"Male","specifics":"rukavice na sport","url":"https://www.fruugo.cz/brankarske-rukavice-prvotridni-kvalita-fotbalove-brankarske-rukavice-ochrana-prstu-pro-mladez-1-par-bila/p-260367540-569033544"}],"placeId":"p0001"},{"centerId":"c0003","id":"0e426941-edba-4912-83ee-d45a7411a8bc","free":true,"children":[{"name":"Michal M.","age":10,"gender":"Male","specifics":"Lego city","url":"https://www.zbozi.cz/vyrobek/lego-city-60316-policejni-stanice/?utm_source=bing&utm_medium=cpc&utm_campaign=microsoft_nakupy_all&utm_content=all&msclkid=137d054b38fa137caf5a6dbc590ae358"}],"placeId":"p0001"},{"centerId":"c0003","id":"553491e5-c7f5-4957-95c8-b721b8e541f9","free":true,"children":[{"name":"Ondřej P.","age":3,"gender":"Male","specifics":"auto","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"1228e556-9c72-4201-b962-10677d3f2019","free":true,"children":[{"name":"Andrea P.","age":15,"gender":"Female","specifics":"kosmetická kazeta Nivea","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"52ca864a-e97c-4c2a-9f2a-93268ac8cd30","free":true,"children":[{"name":"Patrik Ř.","age":12,"gender":"Male","specifics":"mikina s kapucí vel. L","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"bd89a409-6d0f-43a8-b309-918322dc2a9e","free":true,"children":[{"name":"Denis Ř.","age":10,"gender":"Male","specifics":"Lego policie","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"e5eef1c2-88e1-4f41-ab60-e8347c6db27e","free":true,"children":[{"name":"Ella Ř.","age":1,"gender":"Female","specifics":"odrážedlo","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"56030ca5-a193-4e75-97cc-d84a14b26e1a","free":true,"children":[{"name":"Patrik T.","age":1,"gender":"Male","specifics":"zimní boty chlapecké vel. 21","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"84cc40a1-214c-4525-aa88-f30a97fe4ee1","free":true,"children":[{"name":"Dominik T.","age":4,"gender":"Male","specifics":"zimní boty chlapecké vel. 26","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"bd11079c-3ca4-41d5-b1e7-b946969df584","free":true,"children":[{"name":"Karolína T.","age":5,"gender":"Female","specifics":"zimní boty dívčí vel. 29","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"3eb2172d-0f15-4d26-ae4f-d553f2a80006","free":true,"children":[{"name":"Jindra Š.","age":7,"gender":"Male","specifics":"Lego","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"4af786b1-7564-4f6d-a0b1-0708fe0bffd2","free":true,"children":[{"name":"Dominik Ž.","age":11,"gender":"Male","specifics":"3D puzzle Eifellovka","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"caf33777-c457-41cc-a810-c7222561e8ae","free":true,"children":[{"name":"Dominik J.","age":4,"gender":"Male","specifics":"Lego city průzkumné auto","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"4babba1b-aad8-4665-ae09-3ade6c71a667","free":true,"children":[{"name":"Natálie J.","age":7,"gender":"Female","specifics":"Hello Kitty stavebnice (lego)","url":"https://www.hvezdickanova.cz/stavebnice-unico-plus/stavebnice-unico-plus-hello-kitty-89-ks/?gad_source=1&gad_campaignid=20650558008&gbraid=0AAAAAD158o50be1GooqV6hgAgZCtWC3jb&gclid=CjwKCAjw3tzHBhBREiwAlMJoUs3J682mEpCp5JpBLWTjHQB9LJeyJiS7tFsuInEjiUzHUnIZxbppFBoCNVoQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"74597368-8f44-48d9-8eab-a3f755d6805e","free":true,"children":[{"name":"Sandra K.","age":2,"gender":"Female","specifics":"magnetická stavebnice","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"a61ca320-c46e-4898-945b-6c417e595508","free":true,"children":[{"name":"Tomáš O.","age":16,"gender":"Male","specifics":"RC sportovní auto červené","url":"https://kidero.cz/produkt/167248-rc-sportovni-auto-s-volantem-pedaly-a-semaforem-1-16"}],"placeId":"p0001"},{"centerId":"c0003","id":"510abe4a-98ee-4d00-906b-686bbf438554","free":true,"children":[{"name":"Jaroslav O.","age":18,"gender":"Male","specifics":"RC sportivní auto žluté","url":"https://kidero.cz/produkt/228561-rc-sportovni-auto-s-volantem-pedaly-a-semaforem-1-16"}],"placeId":"p0001"},{"centerId":"c0003","id":"81751a84-c6ae-4160-90e0-f4a1f7f86999","free":true,"children":[{"name":"Daniela O.","age":4,"gender":"Female","specifics":"interaktivní medvěd  Betta","url":"https://www.hrackarna.cz/p/interaktivni-medvidek-betta-se-zvuky"}],"placeId":"p0001"},{"centerId":"c0003","id":"7b3dc744-3631-45d9-819c-b1f140450f44","free":true,"children":[{"name":"Radomír P.","age":13,"gender":"Male","specifics":"kuchyňská váha elektronická","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"34832ea5-b67d-47c2-b554-6cebb00ab757","free":true,"children":[{"name":"Emička","age":2,"gender":"Female","specifics":"Albi Kouzelné čtení Kniha pohádky na dobrou noc","url":"Kniha Pohádky na dobrou noc - - Megaknihy.cz"}],"placeId":"p0001"},{"centerId":"c0003","id":"e06f40e5-a261-445e-b0f8-5a10c716774d","free":true,"children":[{"name":"Tadeáš","age":3,"gender":"Male","specifics":"Geomag Supercolor recycled 114 Stavebnice","url":"https://www.svet-stavebnice.cz/cs/geomag-green-collection/4261-geomag-supercolor-recycled-114.html"}],"placeId":"p0001"},{"centerId":"c0003","id":"2333008b-48e3-44a6-873f-33ef5bc6093c","free":true,"children":[{"name":"Sofinka","age":3,"gender":"Female","specifics":"puzzle","url":"https://www.dracik.cz/puzzle-24-big-farma/"}],"placeId":"p0001"},{"centerId":"c0003","id":"79d7bd4d-b510-4315-989b-23900181ca5d","free":true,"children":[{"name":"Karolína","age":10,"gender":"Female","specifics":"K-POP CD","url":"https://www.filmnadvd.cz/jung-kook-bts-golden-cd"}],"placeId":"p0001"},{"centerId":"c0003","id":"06b37bef-7843-47ba-8a73-01edc81bd67c","free":true,"children":[{"name":"Viktorie","age":6,"gender":"Female","specifics":"Sonic plyšák","url":"https://www.sparkys.cz/velky-plysak-sonic-the-hedgehog-30-cm/?msclkid=36cced0e62371641a26485f50820a7ff&utm_source=bing&utm_medium=cpc&utm_campaign=CZ-Shoping-ALL&utm_term=4577060757395458&utm_content=All"}],"placeId":"p0001"},{"centerId":"c0003","id":"05728cb4-ba99-4338-9a79-6e4cd71a24ed","free":true,"children":[{"name":"David","age":14,"gender":"Male","specifics":"spreje","url":"https://www.montana-cans.cz/montana-black-600ml-basic-set"}],"placeId":"p0001"},{"centerId":"c0003","id":"21a0c11b-4462-43e6-a58b-35fe85e5ec70","free":true,"children":[{"name":"Sandy","age":11,"gender":"Female","specifics":"K-POP Batoh BTS","url":"https://www.promerch.cz/bts/bts-or-batoh-bt21-cool-collection-18l"}],"placeId":"p0001"},{"centerId":"c0003","id":"4b000576-94f4-4aa0-88ea-4b524e041542","free":true,"children":[{"name":"Natálka P.","age":7,"gender":"Female","specifics":"Baby Born panenka","url":"https://www.4kids.cz/baby-born-carla-43-cm?gad_source=1&gad_campaignid=23096135179&gbraid=0AAAAAD8uqPRDq21bfe1mJ3vuv1G5wbZvM&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq64sdhOFWqY0glAzbANAaOTJQMAB_hh5MvfjWXhLaIt6OoZ1nA2gZvRoCzMUQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"afee1c22-69e4-4d6b-8ecb-924f9535be0d","free":true,"children":[{"name":"Natálka B.","age":5,"gender":"Female","specifics":"Baby Born panenka","url":"https://www.megaknihy.cz/nezarazeno/25848054-baby-born-carla-43-cm.html?utm_si=RFlidjRTZUc2TWpVNE5EZ3dOVFF5TlRnME9EQTFOQT09&matchtype=&network=x&device=c&creative=&keyword=&placement=&param1=&param2=&adposition=&campaignid=17364182571&adgroupid=&feeditemid=&targetid=&loc_physical_ms=9196664&loc_interest_ms=&searchtype=&gad_source=1&gad_campaignid=17364190527&gbraid=0AAAAADp5MlabGNiHPvU9p7wWKfSL0dR7K&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq641B4gxC-4oZU6qSk_aEbRean5zaomDlbsyXXdAfIJnIUFh_NbyrBhoCtEUQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"b959765a-88a8-45e1-a222-12c1767c20e9","free":true,"children":[{"name":"Kubík B.","age":6,"gender":"Male","specifics":"Kung Fu Panda interaktivní PO","url":"https://www.dracik.cz/interaktivni-kung-fu-panda-po/"}],"placeId":"p0001"},{"centerId":"c0003","id":"b9b08fe6-c736-42a3-82f3-5e3270ebe59c","free":true,"children":[{"name":"Marcel P.","age":12,"gender":"Male","specifics":"Lego","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"8e80bf03-9341-402d-abde-bfb7d1f954c6","free":true,"children":[{"name":"Matyáš Ž.","age":7,"gender":"Male","specifics":"Lego","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"055bc390-e890-47e8-8024-44a835858aef","free":true,"children":[{"name":"Martin B.","age":10,"gender":"Male","specifics":"trolejbus na dálkové ovládání","url":"https://www.ministerstvohracek.cz/trolejbus-na-dalkove-ovladani-36-cm-mestsky-autobus-rc0673/?srsltid=AfmBOop-ZpFO96-AuiOJJJvzYq15YVTGX-X9NeLJSQ1U8y2X_8SFYKqJ"}],"placeId":"p0001"},{"centerId":"c0003","id":"6419d554-2f27-4ab2-96dd-94e5fc97ad5c","free":true,"children":[{"name":"Gábi B.","age":15,"gender":"Female","specifics":"sluchátka Niceboy HIVE Pins 3","url":"https://www.datart.cz/sluchatka-niceboy-hive-pins-3-hive-pins-3-cerna.html"}],"placeId":"p0001"},{"centerId":"c0003","id":"af75430b-ae40-48e6-a4e6-7c13146f12b0","free":true,"children":[{"name":"Kristýna Č.","age":14,"gender":"Female","specifics":"vědomostní hra - desítka","url":"https://www.alza.cz/hracky/desitka-d5466238.htm?kampan=adwhr_hracky_pla_all_vyrobci-css_hry-a-hlavolamy_c_9207135__HRAps00210&gad_source=1&gad_campaignid=14424842557&gbraid=0AAAAAD2xsm60XAzFMF43_YO2N3J6avfMY&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq64rl3onkg1VKsOJrn2_BAJHTxGuT6tTL73rQsKJK8gslkrOihTg0SxoCmzYQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"44d9b0f2-221c-44de-8aa7-6c2dbca66d38","free":true,"children":[{"name":"Martínek Č.","age":3,"gender":"Male","specifics":"interaktivní kniha s perem","url":"https://www.darky.cz/interaktivni-hry-s-mluvicim-perem-120-ukolu?gad_source=1&gad_campaignid=700404401&gbraid=0AAAAADP8aw8GMdXXyOs6cSItcCB3EQfGY&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq63gepiGgSOvm1jwowPuPEMMM1Df8hISdTyYi9n4g9ojvIbWV3YEu-hoC-jYQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"70eabc95-f2fd-4c23-9e38-15b68d3d90be","free":true,"children":[{"name":"Vojtík J.","age":8,"gender":"Male","specifics":"Lego Duplo, Dobble","url":"https://www.alza.cz/hracky/dobble-zoo-d12522924.htm?kampan=adwhr_Hracky_pla_all_top-produkty_rh-top-produkty_c_9207135___HRAls10199_747729145645_~183966294608~&gad_source=1&gad_campaignid=22469765747&gbraid=0AAAAAD2xsm620Qc2TfTbr1Dkc8YOh0j1H&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq67ZmNgT43IVQgY2qvkH0TpsFxLnDRhi8XZc7trUtM_NUCuBGXY6G6xoCcDUQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"6b9b0b17-59ad-494d-83cc-5e7aa8cbd561","free":true,"children":[{"name":"Terezka J.","age":3,"gender":"Female","specifics":"dětská kuchyňka","url":"https://www.dracik.cz/molto-detska-kuchynka/"}],"placeId":"p0001"},{"centerId":"c0003","id":"3fbc687d-7507-42bb-aa42-101866e468d5","free":true,"children":[{"name":"Martínek K.","age":3,"gender":"Male","specifics":"magnetická stavebnice Sheet","url":"https://kidero.cz/produkt/204116-magneticke-stavebnice-se-svetelnymi-efekty-134-dilku?utm_product=8k1Dcmk&utm_source=googleShopping&utm_medium=cpc&utm_campaign=PMax:%20OH_SC_Smartshopping%20B&gad_source=1&gad_campaignid=17348444864&gbraid=0AAAAAoNLuS4EyaOx9VENQNu2f5ybod3oW&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEl4RH5Z1-YoquwildnbvCNel3wtlYjiBmof1d5NBnxH2tlgSShfZxRoCamQQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"c7287fe7-9316-4341-abfd-385fd535b8c8","free":true,"children":[{"name":"Kačenka R.","age":7,"gender":"Female","specifics":"desková hra - děti do 10 let","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"5596be3d-fb78-43bf-95f2-948addc90b5c","free":true,"children":[{"name":"Davídek R.","age":12,"gender":"Male","specifics":"Dobble","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"5755e328-31c3-45f6-8235-45afdd6465c1","free":true,"children":[{"name":"Davča S.","age":10,"gender":"Male","specifics":"fotbalový dres Ronaldino vel.  165","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"5ca59624-64f4-4634-8843-973a0966d318","free":true,"children":[{"name":"Eliška Š.","age":5,"gender":"Female","specifics":"sada korálků na tvoření","url":"https://www.alza.cz/hracky/totum-gabby-sperky-z-koralku-d12923837.htm?utm_source=heureka_cz&utm_medium=product&utm_campaign=heureka_cz_hracky_kreativni-a-naucne_koralky_hrals15044&hgtid=42f5901d-3cb1-4ed8-b692-9a8908f009b9"}],"placeId":"p0001"},{"centerId":"c0003","id":"94e5b2ed-b2da-41f5-b3c5-b543c366140f","free":true,"children":[{"name":"Míša V.","age":6,"gender":"Female","specifics":"Interaktivní kniha s perem","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"059eec17-5934-414c-9b81-102f164bc3de","free":true,"children":[{"name":"Vašík Ř.","age":9,"gender":"Male","specifics":"lego pro kluky -  auta nebo drak","url":"https://www.alza.cz/hracky/lego-speed-champions-76935-nascar-next-gen-chevrolet-camaro-zl1-d12437113.htm"}],"placeId":"p0001"},{"centerId":"c0003","id":"7ed1486b-c40e-4aad-8ee0-8af072cc31f2","free":true,"children":[{"name":"Eliška Ř.","age":13,"gender":"Female","specifics":"sada dekorativní kosmetiky","url":"https://www.drmax.cz/rimmel-extra-3d-lash-omg-kohl-vanocni-kazeta?utm_source=google&utm_medium=cpc&utm_campaign=PLA_CSS-Kr%C3%A1sa-a-p%C3%A9%C4%8De_%28SUB%29_Dekorativn%C3%AD%20kosmetika,%20l%C3%AD%C4%8Den%C3%AD_%28BEE%29&utm_id=17288734725&gad_source=1&gad_campaignid=17288734725&gbraid=0AAAAADQWgQyRJhl5K8McLwcsfz9N90Yvl&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEnLjW2KY---4ne1ZkO5jzaXTqUHh0fqbZz0y4Yi8fi2N5RstO4mEPhoCu00QAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"1bc5cb37-0b69-47f7-8c09-64eb4a9b4f3b","free":true,"children":[{"name":"Terka Ř.","age":12,"gender":"Female","specifics":"sada na výrobu náramků (korálky)","url":"https://www.legenio.cz/make-it-real-sada-na-vyrobu-heishi-naramku/?hgtid=42f5901d-3cb1-4ed8-b692-9a8908f009b9"}],"placeId":"p0001"},{"centerId":"c0003","id":"4d2b6b8b-a198-4998-a11b-53e59e161b1e","free":true,"children":[{"name":"Sofinka Č.","age":3,"gender":"Female","specifics":"interaktivní kniha s perem","url":"https://www.alza.cz/hracky/kouzelne-cteni-kniha-velka-kniha-her-d12502267.htm?kampan=adwhr_Hracky_pla_all_top-produkty_rh-top-produkty_c_9062837___HRAls9822_747729145645_~183966294608~&gad_source=1&gad_campaignid=22469765747&gbraid=0AAAAAD2xsm620Qc2TfTbr1Dkc8YOh0j1H&gclid=CjwKCAjwx-zHBhBhEiwA7Kjq60Q4nKHKESy8Yuww0aAqrTRnUl4j4qMyZ6EkELeiYrDGTtxsfzTKFxoCHTAQAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"16fa884c-0063-4546-b5eb-39f642759f30","free":true,"children":[{"name":"Daniel","age":1,"gender":"Male","specifics":"pleny vel. 3, rýžové kaše Sunar č.4","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"3a739f10-940e-4210-a1a2-736bcbb0748e","free":true,"children":[{"name":"Samík","age":6,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"c56c8090-1274-4ffc-8863-f1ee5038d428","free":true,"children":[{"name":"Damián","age":3,"gender":"Male","specifics":"velké auto","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"f348857e-ce34-4793-9745-13b9e0d2291a","free":true,"children":[{"name":"Lýdie","age":17,"gender":"Female","specifics":"kosmetika, nalepovací nehty - ne špičatý","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"d7f3829d-3c26-4040-9ed6-9037ca47bae5","free":true,"children":[{"name":"Jesica","age":14,"gender":"Female","specifics":"Therian mask base, kosmetika, hygiena, dlouhé návleky na ruce, Halloween černá křídla, nadkolenky","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"211f728e-6aa1-4007-ae35-d27aa14fd2de","free":true,"children":[{"name":"Natálka","age":13,"gender":"Female","specifics":"hřeben, gumičky, sponky, voňavka","url":"https://www.darkoviny.cz/kreativni-kniha-s-mini-samolepkami/?utm_source=tanganica&utm_medium=cpc&utm_campaign=tghf258c1b0e8497f92cb41dd4746a1da07ef00f1fe67eb7b52d6973d08232a81d8&utm_term=CjwKCAjwpOfHBhAxEiwAm1SwEg7X7FxdRAXWTPcLLpZPKUpzXbripaL1G-jOQsJtPUNzXVnqHhiR1hoCCpAQAvD_BwE&gad_source=1"}],"placeId":"p0001"},{"centerId":"c0003","id":"93e2a671-5c5d-4f85-b497-bfca64fd6bc8","free":true,"children":[{"name":"Verunka","age":3,"gender":"Female","specifics":"teplákovka, sponky, gumičky, ponožky, hygiena","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"1b812225-54bf-499d-9c0f-6aa0867c6036","free":true,"children":[{"name":"Daneček","age":4,"gender":"Male","specifics":"velká Nerf pistole na pěnové náboje","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"ef8bbe5d-615e-4941-bd40-3ad9258705d3","free":true,"children":[{"name":"Lucas","age":2,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"44ff46d6-9ba1-425d-b625-6383b477ec7a","free":true,"children":[{"name":"Tomášek","age":13,"gender":"Male","specifics":"fotbalový míč","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"3d754178-ee46-4cb2-acd3-14d50993c277","free":true,"children":[{"name":"Kristýnka","age":11,"gender":"Female","specifics":"kolečkové brusle vel.34","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"f758715b-c0c3-4d30-8779-85e7f10dcc93","free":true,"children":[{"name":"Adelka","age":10,"gender":"Female","specifics":"akrylové fixy mix barev","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"b3c0bf3c-e959-48de-abaa-d1c4efb6d36c","free":true,"children":[{"name":"Kája","age":6,"gender":"Female","specifics":"pes nebo kůň na vodítku, který chodí a dělá zvuky","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"079492cf-b437-40bb-b835-6b260be87126","free":true,"children":[{"name":"Honzík","age":7,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"1b99a206-7ac0-4e2f-b02e-13fa93b51cfb","free":true,"children":[{"name":"Sebastián","age":9,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"5f2efe68-ec7a-4c3b-9f61-e96a817f2500","free":true,"children":[{"name":"Dominik","age":7,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"0151ba2f-dd21-4281-abf9-95548ebcad80","free":true,"children":[{"name":"Stellinka","age":5,"gender":"Female","specifics":"klavírní podložka na podlahu","url":"https://www.kaufland.cz/product/496942042/?kwd=&source=pla&id_unit=387532561664&utm_source=google&utm_medium=cpc&utm_id=19021090997&gad_source=1&gad_campaignid=19014167985&gbraid=0AAAAAo-w6E4HAqlN2KG3HVpOdNo0qc_6N&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEsbDDzHAbmuuh0gQDyYE5vWV42fgHGlMVjlkT0iyh9K2_xGxUFDdCBoCHd4QAvD_BwE"}],"placeId":"p0001"},{"centerId":"c0003","id":"5019c6ac-dc0b-45b4-8340-39db17bca7b0","free":true,"children":[{"name":"Arianka","age":7,"gender":"Female","specifics":"hodinky na simkartu (na volání)","url":"https://www.joom.com/cs/products/62a98d1f6df3030110f803a9?srsltid=AfmBOoo1vSVWyzU4LTDuYZhs3PIfAptVeQn8r5xDpOb5N3dDXjuWZcKq"}],"placeId":"p0001"},{"centerId":"c0003","id":"ad551ad0-3ad1-40c3-9dd0-095a066cdf10","free":true,"children":[{"name":"Samík","age":1,"gender":"Male","specifics":"lezoucí medvídek, medvídek se svítícím bříškem, povlečení do postýlky Tlapková patrola","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"dfdccb36-3214-491b-b39f-48094882bce6","free":true,"children":[{"name":"Nelča","age":12,"gender":"Female","specifics":"lego Friends, beggi vel. 38","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"51e5ddcd-a45f-4122-9911-bba25ca3c867","free":true,"children":[{"name":"Matínek","age":10,"gender":"Male","specifics":"míč Nike na fotbal","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"d74c0805-9d0f-4612-bcd1-4631005f1295","free":true,"children":[{"name":"Filípek","age":2,"gender":"Male","specifics":"pleny č. 5","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"beaa678a-2955-411d-b882-68146fbc0aa8","free":true,"children":[{"name":"Páťa","age":10,"gender":"Male","specifics":"fotbalový míč Umbro, štulpny na fotbal","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"fff9138a-b877-4457-be99-a07864dd67a2","free":true,"children":[{"name":"Honzík","age":2,"gender":"Male","specifics":"kalhotkové pleny č. 5, ubrousky","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"5efb254a-ca89-48b4-8d95-05ebcd071592","free":true,"children":[{"name":"Tadeáš","age":10,"gender":"Male","specifics":"pistole Nerf na pěnové náboje","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"1ee1ff1f-639c-4942-8b53-21b602ba19ad","free":true,"children":[{"name":"Adam","age":17,"gender":"Male","specifics":"bezdrátová sluchátka","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"2c9a57ec-8e4e-4a7e-b5a9-9f89e3355c7e","free":true,"children":[{"name":"Sebastián","age":14,"gender":"Male","specifics":"přenosný reproduktor","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"2750d3b3-ab3f-48b2-9ff8-4e29e199f0af","free":true,"children":[{"name":"Tomáš","age":13,"gender":"Male","specifics":"PTK CD Icedovt Karakoram, ward rico dawgz global CD, yzomandias x nik tendo krunt a vlny CD milion plus","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"90a222a7-c723-4f94-bb8f-e2d23f8129d3","free":true,"children":[{"name":"Petr","age":8,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"446911c8-6c2a-43ba-bb51-afd5e3c4a9fb","free":true,"children":[{"name":"Dianka","age":12,"gender":"Female","specifics":"kufřík s malovátkama","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"20b8818f-a6ea-47b3-9ccb-98b8e3f2439b","free":true,"children":[{"name":"Gábinka","age":3,"gender":"Female","specifics":"kočárek s panenkou","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"12d7c9ea-6897-4494-adba-a6066df15237","free":true,"children":[{"name":"Jarmilka","age":2,"gender":"Female","specifics":"kočárek s panenkou","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"462304d9-256e-42f6-86d9-0d447a137572","free":true,"children":[{"name":"Tomáš","age":15,"gender":"Male","specifics":"Lego Technik (auto)","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"42fbeba5-ed75-4427-b446-d2f13d6eec38","free":true,"children":[{"name":"Lenka","age":13,"gender":"Female","specifics":"knížka australská zvířátka","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"34537cf8-72b2-4340-9921-b5270e63ba17","free":true,"children":[{"name":"Daneček","age":8,"gender":"Male","specifics":"koloběžka na rampy","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"899378ed-e8a8-4b68-b0c2-627532a7f3e6","free":true,"children":[{"name":"Adámek","age":1,"gender":"Male","specifics":"červenomodrá RETRO tatra","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"a21d414c-6fd3-4fe5-bb56-8bb449960643","free":true,"children":[{"name":"Robert","age":12,"gender":"Male","specifics":"sluchátka s mikrofonem, kopačky č. 38-39, dres vel. 152","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"77681c2f-a580-4eea-8e7c-3b43e0b2b2a0","free":true,"children":[{"name":"Christian","age":9,"gender":"Male","specifics":"fotbalový míč, kopačky vel. 35","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"8c39a203-2d94-4d71-8916-b3c31b190b0a","free":true,"children":[{"name":"Nikolas","age":13,"gender":"Male","specifics":"fotbalový míč, kopačky č. 40, chrániče","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"4a6481e4-42cf-4fe1-b68a-c8705ca5c866","free":true,"children":[{"name":"Antonio","age":7,"gender":"Male","specifics":"auto na ovládání","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"54120642-193b-4690-827c-d939649db707","free":true,"children":[{"name":"Brian","age":1,"gender":"Male","specifics":"dřevěné chodítko","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"524fab95-f8bf-4203-8c22-147de94fdade","free":true,"children":[{"name":"Vikitorka","age":6,"gender":"Female","specifics":"panenka a kočárek","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"c5962f01-af8a-4056-a52e-1cd13b4c39c4","free":true,"children":[{"name":"Simonka","age":10,"gender":"Female","specifics":"souprava oblečení (10 let) a boty Stitch vel. 34","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"c801ecae-67c6-400f-a702-e4b6354e7998","free":true,"children":[{"name":"Adrian","age":11,"gender":"Male","specifics":"fotbalový míč, dres vel. 152","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"b521e1fa-1523-4855-bec0-d11cfa0fbd61","free":true,"children":[{"name":"Dana","age":15,"gender":"Female","specifics":"zálibou je móda, líčení, přeje si černou (nebo jinou tmavou) sportovní kabelku (menší, na mobil, klíče, drobnosti), rtěnku, řasenku, lepší šampon","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"b1fef047-71b4-4c66-9642-163fcd33389c","free":true,"children":[{"name":"Pepa","age":15,"gender":"Male","specifics":"černá (nebo jiná spíš tmavá) mikina přes hlavu, s kapucí, vel. M, jakékoliv další oblečení","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"c6013e87-e339-46b4-9fb8-4de18a1abfae","free":true,"children":[{"name":"David","age":14,"gender":"Male","specifics":"tm. modrá nebo černá rozepínací tepláková souprava vel. XXL, modrý skákací míč vel. 85 cm, největší radost má z adventních kalendářů - Milka nebo Kinder (jinou barvu oblečení, nebo výrobce čokoládových adv. kalendářů chlapec pro poruchu autistického spektra neakceptuje)","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"9089929b-2a2e-4253-a949-bf3d34b02f89","free":true,"children":[{"name":"Viky","age":8,"gender":"Female","specifics":"Connetix Tiles Magnetická stavebnice s otáčecí technologií 48 ks - holčičky vědí, že se jedná o drahý dárek, moc si jej však přejí, proto se o něj podělí","url":""},{"name":"Gerti","age":5,"gender":"Female","specifics":"Connetix Tiles Magnetická stavebnice s otáčecí technologií 48 ks - holčičky vědí, že se jedná o drahý dárek, moc si jej však přejí, proto se o něj podělí","url":""}],"placeId":"p0001"},{"centerId":"c0003","id":"9f6263ad-9c7d-4979-9eeb-1f82127c8ec7","free":true,"children":[{"name":"Viktorie","age":8,"gender":"Female","specifics":"kniha Bylinkář, autorka Monika Golasovská","url":""}],"placeId":"p0001"}]
+[
+  {
+    "centerId": "c0001",
+    "id": "0a0a4fde-ab35-462a-94cd-e23797a5e4b9",
+    "free": true,
+    "children": [
+      {
+        "name": "Klára",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Stich plyšák, ráda maluje",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "2fd4d6e2-6340-4759-b38b-c15e0fc45736",
+    "free": true,
+    "children": [
+      {
+        "name": "Petr",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Puzzle, má rád auta",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "68d19ddb-f2c0-4c9b-855a-82e584fc3bd2",
+    "free": true,
+    "children": [
+      {
+        "name": "Lenka",
+        "age": 7,
+        "gender": "Female",
+        "specifics": "Squishy máslo, tančí, maluje",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "0dd6260f-9e6a-45b7-8126-7ae957e8f339",
+    "free": true,
+    "children": [
+      {
+        "name": "Bára",
+        "age": 8,
+        "gender": "Female",
+        "specifics": "Sliz s perlami, ráda tvoří, maluje, zpívá",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "ba9cd3c6-1fc7-4f3c-b58c-17fbcbf841b4",
+    "free": true,
+    "children": [
+      {
+        "name": "Alex",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Puzzle, baví ho fotbal a počítač",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "96ec2786-13f0-4f60-8889-d160d5ec26c2",
+    "free": true,
+    "children": [
+      {
+        "name": "Damián",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Stich hračka, zpěv, hudba, čtení, malovaní",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "7dcd4c95-1421-4e6a-bd5d-3937446d3438",
+    "free": true,
+    "children": [
+      {
+        "name": "Tadeáš",
+        "age": 9,
+        "gender": "Male",
+        "specifics": "Antistresová hračka (něco na mačkání), hokej, počítač, hry",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "7a518690-9c46-4201-aa23-9e8385e9653b",
+    "free": true,
+    "children": [
+      {
+        "name": "Adéla",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Panenka, čtení, malování, zpěv",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "aeeab39f-e77b-40ff-a1d0-1fa2637972a5",
+    "free": true,
+    "children": [
+      {
+        "name": "Leona",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Malování podle čísel, tečkování, tvoření, pletení, tanec, hudba, čtení",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "2bbd27cc-f59e-42ff-8042-f34492f2d206",
+    "free": true,
+    "children": [
+      {
+        "name": "Izabela",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Squishy hračka, vaření, tvoření, háčkování",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "bea36313-4ae2-4f86-ae70-41b72d413f53",
+    "free": true,
+    "children": [
+      {
+        "name": "David",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "Parfém, fotbal, počítač, hry, hudba",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "50730a17-7a5d-4b66-bda0-b97b79c421c6",
+    "free": true,
+    "children": [
+      {
+        "name": "Viktorié",
+        "age": 14,
+        "gender": "Female",
+        "specifics": "Deka na vybarvování, líčení, zpěv, tanec",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "b2a0a1de-73d9-4852-8d8a-b8e2dce03f80",
+    "free": true,
+    "children": [
+      {
+        "name": "Jiří",
+        "age": 14,
+        "gender": "Male",
+        "specifics": "Parfém, počítač, fotbal, kulečník",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "26c3a450-3978-492b-84f4-c954ad39d33f",
+    "free": true,
+    "children": [
+      {
+        "name": "Gabriela",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Organizér na stůl, líčení, čtení, pletení a háčkování",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "f16ba4f3-1efa-4273-bb80-64df45bffb94",
+    "free": true,
+    "children": [
+      {
+        "name": "Lenka",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Parfém, tanec, hudba, pečení",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "d3d39534-9517-4935-9bf0-e1e3f2ba6d88",
+    "free": true,
+    "children": [
+      {
+        "name": "Milan",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Parfém, zpěv, hudba, hra na klavír",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0004",
+    "id": "5f1617fa-5d9c-4c3e-ae9d-ab6164c1dd14",
+    "free": true,
+    "children": [
+      {
+        "name": "Sylvie",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Kosmetika, ráda o sebe pečuje.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "7f49e4bf-ea90-4c8d-8d44-67a689735c59",
+    "free": true,
+    "children": [
+      {
+        "name": "Eliška Mia",
+        "age": 8,
+        "gender": "Female",
+        "specifics": "Keramika, tvoření",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "111f8302-a55b-4f67-9c0c-a5d4b6c13879",
+    "free": true,
+    "children": [
+      {
+        "name": "Jarda",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Deskové hry",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "2a60b072-05df-4c86-b25f-031f46ee5f86",
+    "free": true,
+    "children": [
+      {
+        "name": "Lukáš",
+        "age": 9,
+        "gender": "Male",
+        "specifics": "Fotbal, lukostřelba",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "a629d1f7-7e13-4684-8d1b-fab30a7889b2",
+    "free": true,
+    "children": [
+      {
+        "name": "Miroslav",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Auta, drogerie , voňavka",
+        "url": ""
+      },
+      {
+        "name": "Daniel",
+        "age": 16,
+        "gender": "Male",
+        "specifics": "Auta, drogerie, voňavka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "05fc68be-d3ac-4b27-9c27-f1176af0ca7e",
+    "free": true,
+    "children": [
+      {
+        "name": "Tomáš",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "auta, dětské nářadí, auto na ovládání",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "4d23e0c2-8d77-48cd-96c7-93b911d4a8d5",
+    "free": true,
+    "children": [
+      {
+        "name": "Marek",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "Pexeso, omalovánky, autíčko, skládačky na rozvoj jemné motoriky, kostky, stavebnice",
+        "url": ""
+      },
+      {
+        "name": "Dominik",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Pexeso, omalovánky, autíčko, skládačky na rozvoj jemné motoriky, kostky, stavebnice",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "9397e959-e413-4a8c-97c8-d65131979bd0",
+    "free": true,
+    "children": [
+      {
+        "name": "Sebastián",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Zvířata, dětské knížky, vstupenka do ZOO Plzeň, vstupenka do herny Toboga Plzeň",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "2ebb37e5-9fb7-4a9b-8176-0792e0390014",
+    "free": true,
+    "children": [
+      {
+        "name": "Tomáš",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Tepláková sportovní souprava vel. 114",
+        "url": ""
+      },
+      {
+        "name": "Sofie",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Dívčí tepláková souprava růžová zdobená vel. 128",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "19c5f373-a709-4053-87af-ae986eff4c49",
+    "free": true,
+    "children": [
+      {
+        "name": "Fabián",
+        "age": 11,
+        "gender": "Male",
+        "specifics": "Nazouvací kopačky vel. 37 nebo fotbalový dres vel. 164",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "1e68591a-780e-49cf-91a1-3f806e46156b",
+    "free": true,
+    "children": [
+      {
+        "name": "Nikolas",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Značkové tričko (NIKE), vel. M",
+        "url": ""
+      },
+      {
+        "name": "Samuel",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Pánská toaletní voda Valentino",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f7edef7b-3c92-483b-9c03-76b628d177c8",
+    "free": true,
+    "children": [
+      {
+        "name": "Robin",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "Tepláková souprava vel. 180",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "17cb47c4-b936-4f89-8856-b88ff6a02afe",
+    "free": true,
+    "children": [
+      {
+        "name": "Anna",
+        "age": 7,
+        "gender": "Female",
+        "specifics": "Výtvarné potřeby a Lego",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "352adb59-9fbb-477c-9825-3608610354d5",
+    "free": true,
+    "children": [
+      {
+        "name": "Natálie",
+        "age": 16,
+        "gender": "Female",
+        "specifics": "Parfém Playboy",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "6199c125-b833-4f7f-9abf-c835d35a18ab",
+    "free": true,
+    "children": [
+      {
+        "name": "Marta",
+        "age": 16,
+        "gender": "Female",
+        "specifics": "Přála by si tablet kvůli škole, ale potěšila by ji i dekorativní kosmetika, např. paletka se stíny.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "d1b00618-da2e-46fd-8d71-e7acbcc555bc",
+    "free": true,
+    "children": [
+      {
+        "name": "Samuel",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Cokoliv se Spidermanem, např. tričko vel. 170",
+        "url": ""
+      },
+      {
+        "name": "Dejan",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Lego Mine craft",
+        "url": ""
+      },
+      {
+        "name": "Tea",
+        "age": 4,
+        "gender": "Female",
+        "specifics": "Panenka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "7cd40b93-515f-4935-9fe3-65c64240a256",
+    "free": true,
+    "children": [
+      {
+        "name": "Natália",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Denní krém na obličej s SPF",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "fd1eb5c9-f160-4778-9d8d-af2fd3ef4e15",
+    "free": true,
+    "children": [
+      {
+        "name": "Izabela",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Dívčí taška do první třídy",
+        "url": ""
+      },
+      {
+        "name": "Lukáš",
+        "age": 4,
+        "gender": "Male",
+        "specifics": "Leporelo s dopravními prostředky, nejlépe i se zvuky",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "d3c84a6c-de06-4c4f-a658-88f0f9a5ce4f",
+    "free": true,
+    "children": [
+      {
+        "name": "Benjamin",
+        "age": 4,
+        "gender": "Male",
+        "specifics": "Auto, dětská knížka se zvuky",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "91562d71-eb0c-4fb2-a52f-a8a89cd601ec",
+    "free": true,
+    "children": [
+      {
+        "name": "Adriana",
+        "age": 11,
+        "gender": "Female",
+        "specifics": "Cokoliv na tvoření, antistresové omalovánky, Lego květiny",
+        "url": ""
+      },
+      {
+        "name": "Klára",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Cokoliv na tvoření, antistresové omalovánky, Lego květiny",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "37b32781-ac56-4df3-bd4a-1aac08589cfe",
+    "free": true,
+    "children": [
+      {
+        "name": "Diego",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Věci na fotbal (míč, kniha o fotbale, dres vel. 128-134)",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "4f3a59ac-6400-4ac1-9ae2-6e289086e895",
+    "free": true,
+    "children": [
+      {
+        "name": "Viktorie",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Věci na tvoření - papíry barevné, bambulky, drátky, kamínky, ozdobné lepenky, gumičky, hra Dobble",
+        "url": ""
+      },
+      {
+        "name": "Veronika",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Knížka pohádek, omalovánky, stolní hray, věci na tvoření - barevné papíry, štětce, vodovky, modelína",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f1a22143-4894-49e3-a72c-36da0685fe22",
+    "free": true,
+    "children": [
+      {
+        "name": "Michal",
+        "age": 10,
+        "gender": "Male",
+        "specifics": "Lego Harry Potter a létající automobil",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f63063a8-dd56-43b8-a391-cb36b1752367",
+    "free": true,
+    "children": [
+      {
+        "name": "Claudie",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Poukázka do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "2189dc88-ba55-49c1-98b6-f33d03ade741",
+    "free": true,
+    "children": [
+      {
+        "name": "Natálie",
+        "age": 8,
+        "gender": "Female",
+        "specifics": "Poukázka do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "3b04a071-0f81-43cf-8cf2-87bc4fed50e8",
+    "free": true,
+    "children": [
+      {
+        "name": "Derin",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Lego Spiderman nebo autíčka",
+        "url": ""
+      },
+      {
+        "name": "Diana",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Kosmetika, poukázka do drogerie dm",
+        "url": ""
+      },
+      {
+        "name": "Adrian",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Dres Mbappé nebo fotbalový míč",
+        "url": ""
+      },
+      {
+        "name": "Nikola",
+        "age": 11,
+        "gender": "Female",
+        "specifics": "Poukázka do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f638149a-330e-452a-baed-eb1d3d12600c",
+    "free": true,
+    "children": [
+      {
+        "name": "Vanesa",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Přála by si fixy, autíčka nebo Lego Duplo (spíš pro kluky). Nebo by si moc přála auto na ovládání, čím větší, tím lepší.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "2906ef72-b1ea-4182-97c8-2cafdbb5b393",
+    "free": true,
+    "children": [
+      {
+        "name": "Tobiáš",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Lego",
+        "url": ""
+      },
+      {
+        "name": "Marcel",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Lego pro 6leté. Má lehkou mentální retardaci, ale Lego ho moc baví.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "1d7c7c26-380b-409d-884f-67f02bd3faaf",
+    "free": true,
+    "children": [
+      {
+        "name": "Jiří",
+        "age": 16,
+        "gender": "Male",
+        "specifics": "Lego fotbalové",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "cafbe371-c9c2-4f3a-a706-f2172b55c6d5",
+    "free": true,
+    "children": [
+      {
+        "name": "Natálie",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Dívka s mentální retardací - rozvojové hračky, puzzle s většími kousky pro 3-4 leté dítě.",
+        "url": ""
+      },
+      {
+        "name": "Melisa",
+        "age": 3,
+        "gender": "Female",
+        "specifics": "Mluvící panenka - miminko",
+        "url": ""
+      },
+      {
+        "name": "Marek",
+        "age": 1,
+        "gender": "Male",
+        "specifics": "Rozvojové hračky nebo hrající hračka na kočárek",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "ce349101-c3bd-4038-8591-35da16db82d0",
+    "free": true,
+    "children": [
+      {
+        "name": "Pavel",
+        "age": 14,
+        "gender": "Male",
+        "specifics": "Fotbalový dres, velikost M nebo cokoliv na fotbal",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "dad1c833-c73d-493b-85ee-be79cbe99f16",
+    "free": true,
+    "children": [
+      {
+        "name": "Leon",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Fotbalový dres, nebo cokoliv na fotbal velikost S, kopačky velikosti 43",
+        "url": ""
+      },
+      {
+        "name": "Ivan",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Fotbalový dres, nebo cokoliv na fotbal velikost 152/158, fotbalové kartičky FIFA Adrenalyn",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "e43ffdae-b629-4ffc-ba22-2083004a180a",
+    "free": true,
+    "children": [
+      {
+        "name": "Melisa",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Poukázka do H&M, poukázka do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "c07d42a4-22e0-42d8-a5b9-afcb4f27463a",
+    "free": true,
+    "children": [
+      {
+        "name": "Adéla",
+        "age": 14,
+        "gender": "Female",
+        "specifics": "Lego Harry Potter",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "cf82292c-68e7-46bc-9c2b-fd4996701f31",
+    "free": true,
+    "children": [
+      {
+        "name": "Gabriela",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Stolní hra, puzzle nebo stavebnice",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "168bbb77-76ac-4947-8115-f1ca8ae620c5",
+    "free": true,
+    "children": [
+      {
+        "name": "Matyáš",
+        "age": 10,
+        "gender": "Male",
+        "specifics": "Lego",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "b7aaebee-9ee0-448c-bc3d-8ea7a6c0b16f",
+    "free": true,
+    "children": [
+      {
+        "name": "Josef",
+        "age": 17,
+        "gender": "Male",
+        "specifics": "Lego technik",
+        "url": ""
+      },
+      {
+        "name": "Matyáš",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Harry Potter a Ohnivý pohár - kniha",
+        "url": ""
+      },
+      {
+        "name": "Andreas",
+        "age": 9,
+        "gender": "Male",
+        "specifics": "Deskové hry pro rodinu, lego Harry Potter",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "ff75c248-9f7d-42db-b120-ace2891e8903",
+    "free": true,
+    "children": [
+      {
+        "name": "Tobiáš",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Knihy k Albi tužce",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "8db47ea4-9bb4-4730-971c-103a16bd3a98",
+    "free": true,
+    "children": [
+      {
+        "name": "Jakub",
+        "age": 10,
+        "gender": "Male",
+        "specifics": "Kvalitní pastelky, sbírka kamenů",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "8a8a21b7-31ab-418d-93aa-463edd8c6291",
+    "free": true,
+    "children": [
+      {
+        "name": "Sofie",
+        "age": 8,
+        "gender": "Female",
+        "specifics": "Lego pro holky",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "ecba3655-cfea-4b52-ab43-9e6fc62ad259",
+    "free": true,
+    "children": [
+      {
+        "name": "Jan",
+        "age": 14,
+        "gender": "Male",
+        "specifics": "Poukázka do H&M nebo Cropp",
+        "url": ""
+      },
+      {
+        "name": "Alexander",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Poukázka do H&M nebo Cropp",
+        "url": ""
+      },
+      {
+        "name": "Kateřina",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Poukázka do H&M nebo do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "e8718f47-7729-474c-8d1d-61a6d9404f6a",
+    "free": true,
+    "children": [
+      {
+        "name": "Jiřina",
+        "age": 14,
+        "gender": "Female",
+        "specifics": "Poukázka do H&M, poukázka do DM",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "6a952bcf-fc9f-4463-bad2-313977c16bdd",
+    "free": true,
+    "children": [
+      {
+        "name": "Michal",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "Lego technic nebo magnetická stavebnice",
+        "url": ""
+      },
+      {
+        "name": "Adam",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Velká stavebnice DUPLO, auta/bagry",
+        "url": ""
+      },
+      {
+        "name": "Veronika",
+        "age": 3,
+        "gender": "Female",
+        "specifics": "Interaktivní knížka, panenka s doplňky",
+        "url": ""
+      },
+      {
+        "name": "Terezka",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Kreativní sady - šperky, experimentální sada - krystaly, chemické pokusy",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "80f05b3e-5f2b-4c0a-91af-dc5538acae84",
+    "free": true,
+    "children": [
+      {
+        "name": "Patrik",
+        "age": 17,
+        "gender": "Male",
+        "specifics": "Dárková karta - Brand House nebo Cropp",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "0c75f5fb-c0de-4644-bb63-8cb6959ea57a",
+    "free": true,
+    "children": [
+      {
+        "name": "Sophie",
+        "age": 2,
+        "gender": "Female",
+        "specifics": "Malá kuchyňka nebo Lego Duplo",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "be6bedc0-3800-4d95-aaf5-6f1ebc267416",
+    "free": true,
+    "children": [
+      {
+        "name": "Josef",
+        "age": 10,
+        "gender": "Male",
+        "specifics": "RC auto, Nerf",
+        "url": ""
+      },
+      {
+        "name": "Václav",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "RC auto, Nerf",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "890ad0e8-50fb-4557-995a-74deaa302ba5",
+    "free": true,
+    "children": [
+      {
+        "name": "Veronika",
+        "age": 13,
+        "gender": "Female",
+        "specifics": "Poukázka do H&M, do drogerie dm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "3851052e-9ba4-477a-9bcd-39ab046321e8",
+    "free": true,
+    "children": [
+      {
+        "name": "Hana",
+        "age": 14,
+        "gender": "Female",
+        "specifics": "Dárková karta do drogerie dm, sportovní láhev (na fotbal)",
+        "url": ""
+      },
+      {
+        "name": "Věra",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Koňská sada - Schleich, Návštěva stáje - zážitková péče o koně",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "225a7552-7b87-4e39-8c51-09629fa690c3",
+    "free": true,
+    "children": [
+      {
+        "name": "Václav",
+        "age": 16,
+        "gender": "Male",
+        "specifics": "Dárková karta do drogerie dm, Brand house nebo Cropp",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "612421cd-0cd7-4a1c-9cc1-d55bb51ce77a",
+    "free": true,
+    "children": [
+      {
+        "name": "Patty",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Dárková karta Brand house nebo Cropp",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f15e7071-0a4e-46fc-b265-4635e68c0e34",
+    "free": true,
+    "children": [
+      {
+        "name": "Miroslava",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Dívka s mentální retardací (odpovídá 2-3 letému dítěti). Mazací sešity - první grafomotorika, barvy a tvary, \"Najdi a spoj\", oblékací panenka/figurka.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "94dcec7c-2fa1-4f0c-b97e-f3ebb042a6fe",
+    "free": true,
+    "children": [
+      {
+        "name": "Jonáš",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Má rád autíčka a puzzle.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "3ed755be-e441-4b62-aaf7-cc98946eccbe",
+    "free": true,
+    "children": [
+      {
+        "name": "Dominik",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Rád sleduje fotbal a také má rád Tlapkovou patrolu.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "9de0b5fe-2743-4259-b259-cfb24ca0da04",
+    "free": true,
+    "children": [
+      {
+        "name": "David",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Hračka odpovídající věku",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f8719214-8b5d-4295-afe2-8186408bc983",
+    "free": true,
+    "children": [
+      {
+        "name": "Vendula",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Dekorativní kosmetika",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "c8db47b0-23e2-4c8b-bc59-f7e32659a323",
+    "free": true,
+    "children": [
+      {
+        "name": "Anita",
+        "age": 2,
+        "gender": "Female",
+        "specifics": "Hračka na rozvoj motoriky, dětská knížka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "f1c89b2e-f400-4227-8614-b675670062ab",
+    "free": true,
+    "children": [
+      {
+        "name": "Michaela",
+        "age": 16,
+        "gender": "Female",
+        "specifics": "Dekorativní kosmetika",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "e95c473a-1db1-4fe8-b098-56d2dfb53b2a",
+    "free": true,
+    "children": [
+      {
+        "name": "Petr",
+        "age": 10,
+        "gender": "Male",
+        "specifics": "Sportovní batoh značky Nike nebo jiné značky",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "0dafb805-a51f-4d3e-8cb0-f503a4329bac",
+    "free": true,
+    "children": [
+      {
+        "name": "Samuel",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Pastelky, tužky a nějaké věci na vybarvování nebo výtvarné tvoření a libovolná pohádková knížka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "65e07446-91a4-4546-bc6a-9a6eb1b7d7a8",
+    "free": true,
+    "children": [
+      {
+        "name": "Aurelia",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Panenka a plyšový pejsek a sešity na procvičování pro 2. třídu",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "9d2710ff-9522-4432-a90b-f32140522fc9",
+    "free": true,
+    "children": [
+      {
+        "name": "Anna",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Dětská kytara a sešity na procvičování do školy pro 4. třídu",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "5a361b10-9152-4bef-9b94-1923d38694ca",
+    "free": true,
+    "children": [
+      {
+        "name": "Rozárie",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Dětské kolo",
+        "url": ""
+      },
+      {
+        "name": "Mario",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Vláček a koleje, míč na fotbal nebo házenou",
+        "url": ""
+      },
+      {
+        "name": "Tomáš",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Cyklistické nářadí, bezdrátová sluchátka, ledvinka značky Trapstar",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "4ca29a14-b951-47c1-bd0c-784dd39417b2",
+    "free": true,
+    "children": [
+      {
+        "name": "Eliška",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Výtvarné potřeby, dívčí jogamatka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "b8a6e953-0918-4160-9f57-54a4b89ebfde",
+    "free": true,
+    "children": [
+      {
+        "name": "Laura",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Panenka Barbie s příslušenstvím",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "29a70d47-8350-4de8-8f5a-d51167c03e55",
+    "free": true,
+    "children": [
+      {
+        "name": "Adéla",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Lego - auto",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "970aa6b1-71cc-45de-b709-52250e49222f",
+    "free": true,
+    "children": [
+      {
+        "name": "Mikuláš",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Albi tužka a libovolná kniha nebo společenská hra",
+        "url": ""
+      },
+      {
+        "name": "Helena",
+        "age": 9,
+        "gender": "Female",
+        "specifics": "Dětská kniha o záhadách, nažehlovací kamínky/korálky, dívčí kosmetika",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0004",
+    "id": "7bf0b12e-405e-4ae4-bc68-6f537d3e785d",
+    "free": true,
+    "children": [
+      {
+        "name": "Daniel Ricardo",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "Bezdrátová sluchátka, fotbalový dres vel. 164 - 170 cm",
+        "url": ""
+      }
+    ],
+    "placeId": "p0002"
+  },
+  {
+    "centerId": "c0006",
+    "id": "0b44acd4-d3ba-45cf-b9e7-ddff0cfdc55f",
+    "free": true,
+    "children": [
+      {
+        "name": "Ján",
+        "age": 4,
+        "gender": "Male",
+        "specifics": "Má těžké kombinované postižení a centrální poškození zraku. Je těžké najít hračku, která by ho zaujala, ale tato funguje.",
+        "url": "https://www.gastro-trade.cz/bublinkova-trubicova-lampa-16-barev-80-cm-senzoricka-akvarijni-lampa-pro-ulevu-a-uklidneni/"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "11c1cceb-3fc7-4397-9e59-0c3511398be2",
+    "free": true,
+    "children": [
+      {
+        "name": "Michal",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Má těžkou vývojovou dysfázii, má rád knihy, které na něj mluví a miluje vojenská letadla. Knihy k mluvící albi tužce, konečný výběr necháme na dárcích, děkujeme, např. encyklopedie pro předškoláky, minikniha - denní činnosti, kniha Zvířátka na statku, kniha Hravá písmenka, kniha Hravá čísla",
+        "url": "https://albi.cz/kouzelne-cteni/"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "5a71e03e-7b1e-41bc-a6eb-2f40e6bd5497",
+    "free": true,
+    "children": [
+      {
+        "name": "Lily",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Má kombinované postižení, má ráda pejsky, kteří jí pomáhají k rozmluvení, ale i k podpoře hmatového vnímání.",
+        "url": "https://www.diakonino.sk/ruffov-dom-hladaj-a-najdi"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "cc71ab2a-0b00-4fda-9e4c-78c13856294f",
+    "free": true,
+    "children": [
+      {
+        "name": "Oisin",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Má vzácný syndrom, nemluví, rád si hraje s auty. Tato hra by mu mohla pomoci k rozvoji komunikace obrázky a třeba později i k rozvoji řeči.",
+        "url": "https://www.alex-shop.cz/mluvici-panel-54-x-71cm/"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "70c25287-08e1-4756-9b61-4fbb7f3eb5a4",
+    "free": true,
+    "children": [
+      {
+        "name": "Laura",
+        "age": 4,
+        "gender": "Female",
+        "specifics": "Dívka se vzácným syndomem, těžko se hledá, co ji zaujme. Vibrační míč by jí mohl pomoci zvědomit ruce, může si hrát s rodiči či bráchou.",
+        "url": "https://www.alex-shop.cz/masazni-mic-11-cm/"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "7440794c-6f42-4c57-8c98-b5d7cdcc9729",
+    "free": true,
+    "children": [
+      {
+        "name": "Miky",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "Chlapec s Prader-Willi syndromem, kombinuje slova a znakování, tato pomůcka ho podpoří nejen v rozvoji řeči.",
+        "url": "https://www.inspio.cz/p/edukacni-kniha-pro-deti-plna-tvurcich-aktivit"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "2fb4cd47-c6ad-4652-b1e1-4b21d301fa27",
+    "free": true,
+    "children": [
+      {
+        "name": "Thorsten",
+        "age": 1,
+        "gender": "Male",
+        "specifics": "Chlapec s tuberózní sklerózou, drobné nádory má v mozku, srdci, zasahují i vidění. Potřebuje podporu zraku a celkového vývoje. Má rád hudbu, často navštěvuje muzikoterapii. Tato hračka ho bude moc bavit. Maminka velmi děkuje za tuto možnost.",
+        "url": "https://www.elisdesign.cz/hudebni-hracka-pro-deti-elektronicky-dj-set/"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "826b5d0e-86f5-47f3-8ca7-70a4c81178f6",
+    "free": true,
+    "children": [
+      {
+        "name": "Bártík",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Sourozenec dítěte s postižením zraku. Společně rádi sportují, hru využijí doma na zahradě, kde rádi společně tráví čas.",
+        "url": "https://www.decathlon.cz/p/sada-roundnet/333975/c382c165m8647739"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "556bd046-fc6c-4fff-a691-16151c78dd96",
+    "free": true,
+    "children": [
+      {
+        "name": "Jeremiáš",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Sourozenec dítěte s postižením zraku. Společně rádi sportují, hru využijí doma na zahradě, kde rádi společně tráví čas.",
+        "url": "https://www.decathlon.cz/p/sada-cornhole-compact-pripravena-ke-hre/344171/m8775679"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0006",
+    "id": "af808890-4a77-446c-84a1-640f549ed33c",
+    "free": true,
+    "children": [
+      {
+        "name": "Nikola",
+        "age": 1,
+        "gender": "Female",
+        "specifics": "Nikolka má těžkou zrakovou vadu, je prakticky nevidomá. Sama zatím nechodí. Bydlí v domě bez výtahu, pomohl by jim lehký kočárek.",
+        "url": "https://allegro.cz/produkt/sportovni-kocarek-momi-estelle-ruzovy-lehky-skladaci-kompaktni-jako-kufr-63929472-0a0c-4cad-b72c-128eae6d8ed9"
+      }
+    ],
+    "placeId": "p0001"
+  },
+  {
+    "centerId": "c0007",
+    "id": "989d2143-d9dd-4f1a-937a-451a53026a81",
+    "free": true,
+    "children": [
+      {
+        "name": "Jiřík",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "Má poruchu autistického spektra a svalovou dystrofií. Tato točící židle by mu udělala radost.",
+        "url": "https://www.kaufland.cz/product/586335098/"
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "01f6db9b-9a4e-4491-9e3a-59074c3121af",
+    "free": true,
+    "children": [
+      {
+        "name": "Matěj",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "Dřevěná vláčkodráha",
+        "url": "https://lidl.cz/p/lupilu-drevena-zeleznice-xl-cesta-po-evrope-cesta-kolem-sveta/p100412300"
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "52f5089b-44a9-4021-8651-e92e71936526",
+    "free": true,
+    "children": [
+      {
+        "name": "Tobík",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Rád hledá bezpečné prostředí a přál by si dětský stan.",
+        "url": "https://lidl.cz/p/lupilu-detsky-stan-na-hrani-tlapkova-patrola/p100407398001"
+      },
+      {
+        "name": "Kačenka",
+        "age": 1,
+        "gender": "Female",
+        "specifics": "Dětská vkládačka",
+        "url": ""
+      },
+      {
+        "name": "Míša",
+        "age": 17,
+        "gender": "Male",
+        "specifics": "Baví ho počítače a rád by se líbil nějaké slečně. Přál by si sluchátka, klávesnici, pánskou vůni.",
+        "url": ""
+      },
+      {
+        "name": "Viktorka",
+        "age": 12,
+        "gender": "Female",
+        "specifics": "Ráda se voní a velmi ráda kreslí.",
+        "url": ""
+      },
+      {
+        "name": "Sofinka",
+        "age": 8,
+        "gender": "Female",
+        "specifics": "Má ráda figurky Little pets shop.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "e28d664b-a081-47c3-a631-d8bc1ee6e3bb",
+    "free": true,
+    "children": [
+      {
+        "name": "Terezka",
+        "age": 15,
+        "gender": "Female",
+        "specifics": "Kosmetika",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "834c755c-0bcc-43b5-8eba-3f37991db634",
+    "free": true,
+    "children": [
+      {
+        "name": "Deniska",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Má ráda koně a hudební nástoje.",
+        "url": "https://www.megaknihy.cz/hudebni-hracky/26475573-elektronicke-pianino-kvetiny.html"
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "550c5ada-c6fe-4842-9229-e167ff48c57a",
+    "free": true,
+    "children": [
+      {
+        "name": "Davídek",
+        "age": 1,
+        "gender": "Male",
+        "specifics": "Dětská vkládačka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "f51883cf-ff59-4a45-8252-8afaa2cd7f8c",
+    "free": true,
+    "children": [
+      {
+        "name": "Viky",
+        "age": 7,
+        "gender": "Female",
+        "specifics": "Drogerie",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "44be421f-56f9-481c-b513-b1fa833deaf6",
+    "free": true,
+    "children": [
+      {
+        "name": "Terka",
+        "age": 14,
+        "gender": "Female",
+        "specifics": "Kosmetika",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "2daa09a8-6af1-4296-a75c-5758e8c86870",
+    "free": true,
+    "children": [
+      {
+        "name": "Adámek",
+        "age": 7,
+        "gender": "Male",
+        "specifics": "Maxi puzzle s námětem zvířat",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "47f7eadd-aba5-4082-85cc-2f0ba9753aad",
+    "free": true,
+    "children": [
+      {
+        "name": "Mareček",
+        "age": 6,
+        "gender": "Male",
+        "specifics": "Povlečení s Bingem nebo cokoliv s touto postavičkou, co nemůže spolknout nebo vdechnout.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "5c859fea-ba59-4702-aaea-16c47db6cb2b",
+    "free": true,
+    "children": [
+      {
+        "name": "Alichan",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Přál by si Albi tužku. Dítě s autismem a opožděným vývojem.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "33ea8d3d-2def-41f8-b5ca-af9438f3ae5b",
+    "free": true,
+    "children": [
+      {
+        "name": "Jakub",
+        "age": 4,
+        "gender": "Male",
+        "specifics": "Albi knížka Karol a Kvído",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "2e494727-214f-4ee6-ac57-a46543289806",
+    "free": true,
+    "children": [
+      {
+        "name": "Matýsek",
+        "age": 2,
+        "gender": "Male",
+        "specifics": "Ortopedický terapeutický koberec. Chlapec je po léčbě mozkového nádoru.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "30f39966-6528-4440-bc8e-d24e62e9fb20",
+    "free": true,
+    "children": [
+      {
+        "name": "Kristýnka",
+        "age": 6,
+        "gender": "Female",
+        "specifics": "Mluvící české kartičky. Holčička s autismem a opožděným vývojem.",
+        "url": ""
+      },
+      {
+        "name": "Rozárka",
+        "age": 3,
+        "gender": "Female",
+        "specifics": "Hračky do vany",
+        "url": ""
+      },
+      {
+        "name": "Viktorka",
+        "age": 1,
+        "gender": "Female",
+        "specifics": "Mluvící plyšové zvířátko",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "c44ff9c8-69a1-4516-9023-3d2f731ce10e",
+    "free": true,
+    "children": [
+      {
+        "name": "Nikolas",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Albi kniha Krtkovy příběhy",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "06a83a9e-fdfe-460d-9e61-6f0db2e64f8e",
+    "free": true,
+    "children": [
+      {
+        "name": "Martínek",
+        "age": 4,
+        "gender": "Male",
+        "specifics": "Ortopedický terapeutický koberec. Dítě s autismem, opožděným vývojem a svalovou dystrofií.",
+        "url": ""
+      },
+      {
+        "name": "Vašík",
+        "age": 1,
+        "gender": "Male",
+        "specifics": "Zvuková vkládačka",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0007",
+    "id": "8ec73e31-b822-4364-85d1-7a27998ddefc",
+    "free": true,
+    "children": [
+      {
+        "name": "Daneček",
+        "age": 5,
+        "gender": "Male",
+        "specifics": "Pohádkové Albi knihy",
+        "url": ""
+      }
+    ],
+    "placeId": "p0004"
+  },
+  {
+    "centerId": "c0001",
+    "id": "2e26e384-4ce6-4b9c-9e2e-c1db8efd3b85",
+    "free": true,
+    "children": [
+      {
+        "name": "Petr",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Knížka Tajná dračí škola 5. a 6. díl (v češtině).",
+        "url": "https://www.megaknihy.cz/nezarazeno/26644283-tajna-draci-skola-5-tribunal-sedmi-plamenu.html"
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "0fda4ef7-3f55-4cff-9d5f-95191945e1fb",
+    "free": true,
+    "children": [
+      {
+        "name": "Tobiáš",
+        "age": 15,
+        "gender": "Male",
+        "specifics": "Rád fotí a přál by si foťák zrcadlovku.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "dfe942aa-7861-4d4d-b2ab-df60b0efe79c",
+    "free": true,
+    "children": [
+      {
+        "name": "Isabel",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Má ráda tvoření a pracovní činnosti.",
+        "url": ""
+      },
+      {
+        "name": "Rafael",
+        "age": 9,
+        "gender": "Male",
+        "specifics": "Lego nebo encyklopedie o zvířatech",
+        "url": ""
+      },
+      {
+        "name": "Miki",
+        "age": 8,
+        "gender": "Male",
+        "specifics": "Lego nebo encyklopedie o zvířatech",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "0247b158-abc5-471c-a9b4-5fde37d66bc9",
+    "free": true,
+    "children": [
+      {
+        "name": "Martin",
+        "age": 12,
+        "gender": "Male",
+        "specifics": "Předplatné časopisu Čtyřlístek",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "e29eeef0-c633-43de-a6ba-f18ccc8c8ec6",
+    "free": true,
+    "children": [
+      {
+        "name": "Filip",
+        "age": 17,
+        "gender": "Male",
+        "specifics": "Přál by si holicí strojek, klučičí kosmetiku a lístky do kina. Baví ho šachy a nově se naučil jezdit na kole.",
+        "url": ""
+      },
+      {
+        "name": "Damián",
+        "age": 9,
+        "gender": "Male",
+        "specifics": "Přál by si dětský kosmetický balíček, Pokémoni - hra Pokémon Double nebo Pokémon Monopoly. Baví ho stolní hry, koloběžka a míčové hry.",
+        "url": ""
+      },
+      {
+        "name": "Marek",
+        "age": 3,
+        "gender": "Male",
+        "specifics": "Má rád mašinky, staví koleje, bublifuk.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "4cddfe0f-d689-4c37-960c-62e15e71f589",
+    "free": true,
+    "children": [
+      {
+        "name": "Marek",
+        "age": 13,
+        "gender": "Male",
+        "specifics": "Přál by si kovového ježka v kleci, který se dá rozšroubovat. Moc ho baví Rychlé šípy.",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  },
+  {
+    "centerId": "c0001",
+    "id": "0960ed79-4036-451a-9888-8effc0f8c5dd",
+    "free": true,
+    "children": [
+      {
+        "name": "Jana",
+        "age": 13,
+        "gender": "Female",
+        "specifics": "Tablet s tužkou (pro všechny holky dohromady), freestylová koloběžka",
+        "url": ""
+      },
+      {
+        "name": "Anna",
+        "age": 10,
+        "gender": "Female",
+        "specifics": "Tablet s tužkou (pro všechny holky dohromady), ruční práce, háčkování",
+        "url": ""
+      },
+      {
+        "name": "Dorotka",
+        "age": 5,
+        "gender": "Female",
+        "specifics": "Tablet s tužkou (pro všechny holky dohromady), magnetická stavebnice, větší figurky zvířat",
+        "url": ""
+      }
+    ],
+    "placeId": "p0003"
+  }
+]
