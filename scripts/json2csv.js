@@ -3,6 +3,7 @@ const json2csv = require('json2csv')
 
 const centerList = require('../__data__/center.json')
 const familyList = require('../__data__/family.json')
+// const familyList = require('../__data__/reserved-20261203-2300.json').families
 const placeList = require('../__data__/place.json')
 
 const centerDict = _centerListToDict(centerList)
@@ -19,12 +20,14 @@ familyList
       .forEach((child) => {
         data.push({
           familyId: family.id,
+          code: family.packageCode,
           name: child.name,
           age: child.age,
           specifics: child.specifics,
           gender: child.gender,
           donor: family.contact?.name,
           email: family.contact?.email,
+          phone: family.contact?.phone,
           transfer: _isTransferNecessary(family.centerId, family.chosenCenterId),
           chosenOriginCenter:
             centerDict[family.chosenCenterId]?.name ||
@@ -37,12 +40,14 @@ familyList
 
 const fields = [
   'familyId',
+  'code',
   'name',
   'age',
   'specifics',
   'gender',
   'donor',
   'email',
+  'phone',
   'transfer',
   'chosenOriginCenter',
   'originCenter',
